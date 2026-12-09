@@ -1,0 +1,124 @@
+{
+ "native": {
+  "title": "Native (APK Kotlin + Jetpack Compose)",
+  "summary": "Seluruh UI Compose memakai token tema; slash command berjalan di dalam aplikasi lewat NxThemeStore.run().",
+  "files": [
+   "src/ui/theme/Themes.kt",
+   "src/ui/theme/ThemeIds.kt",
+   "src/ui/theme/ThemesExtra.kt",
+   "src/ui/theme/NexoraTheme.kt",
+   "src/ui/theme/ThemeSettings.kt",
+   "src/ui/theme/NxThemeStore.kt",
+   "src/ui/theme/NxTypography.kt",
+   "src/ui/presets/PresetEnums.kt",
+   "src/ui/presets/Shapes.kt",
+   "src/ui/components/Glass.kt",
+   "src/ui/components/MeshBackground.kt",
+   "src/ui/components/Motion.kt",
+   "src/ui/components/GlassTopBar.kt",
+   "src/ui/components/FloatingNav.kt",
+   "src/ui/components/NxTabBar.kt",
+   "src/ui/components/Inputs.kt",
+   "src/ui/components/EmptyStates.kt",
+   "src/ui/background/NexoraBackground.kt",
+   "src/ui/background/Particles.kt",
+   "src/ui/background/PhotoBackground.kt",
+   "src/ui/loaders/NxLoader.kt",
+   "src/ui/motion/NxMotion.kt",
+   "src/ui/motion/NxShapes.kt",
+   "src/ui/command/NxRegistry.kt",
+   "src/ui/command/NxCommand.kt",
+   "src/ui/command/NxCommandBar.kt",
+   "src/ui/demo/ThemeGalleryScreen.kt",
+   "lottie/*.json  ->  app/src/main/assets/lottie/"
+  ],
+  "steps": [
+   "Audit proyek: versi Kotlin (perlu 1.9+ untuk Enum.entries; kalau lebih lama ganti entries -> values()), versi Compose BOM, package utama.",
+   "Salin berkas Kotlin ke package UI proyek dan sesuaikan baris package/import (default com.nexoracloud.app.ui.*).",
+   "Salin lottie/*.json ke app/src/main/assets/lottie/.",
+   "Jalankan python3 tools/generate.py bila registry diubah, lalu salin ulang berkas yang berubah (ThemeIds/ThemesExtra/PresetEnums/NxRegistry).",
+   "Buat NxThemeStore(context) satu kali (mis. di Application/Activity) lalu bungkus root dengan NexoraTheme(store) { Box { NexoraBackground(); ... } }.",
+   "Ganti pemanggilan GlassSurface/FloatingNav lama tidak perlu: keduanya sudah otomatis mengikuti SurfaceStyle/TabStyle/CornerStyle.",
+   "Tambahkan NxCommandBar(store) di layar Pengaturan Tampilan agar pengguna/AI bisa mengetik /perintah.",
+   "Dependency: Material Icons Extended, androidx.activity-compose (photo picker), tanpa library Lottie. Jangan ubah versi BOM proyek.",
+   "Build, lalu uji light/dark, font scale, motion Off, dan ThemeGalleryScreen untuk semua tema."
+  ]
+ },
+ "css": {
+  "title": "CSS murni (tanpa JavaScript)",
+  "summary": "Tema dipilih lewat atribut data-nx-* pada <html>. Latar partikel memakai 18 elemen <i> yang ditulis manual.",
+  "files": [
+   "css/nexora.css  (atau css/modules/*.css bila ingin memilih sendiri)"
+  ],
+  "steps": [
+   "Tambahkan <link rel=\"stylesheet\" href=\"css/nexora.css\"> dan class nx-root pada <body>.",
+   "Set atribut pada <html>, contoh: data-nx-theme=\"kosmik\" data-nx-mode=\"dark\" data-nx-surface=\"glass\" data-nx-tab=\"glass-float\" data-nx-bg=\"galaxy\".",
+   "Tambahkan <div class=\"nx-bg\"> berisi 18 elemen <i></i> di awal <body>.",
+   "Pakai class .nx-surface untuk kartu, .nx-tabs/.nx-tab untuk navigasi, .nx-btn, .nx-chip, .nx-loader[data-loader].",
+   "Indikator tab bergeser butuh --nx-i (indeks aktif) yang diatur lewat style inline atau JS kecil sendiri.",
+   "Foto latar: data-nx-bg=\"photo\" dan style=\"--nx-photo:url(foto.jpg);--nx-dim:.3;--nx-photo-blur:6px\"."
+  ]
+ },
+ "css-first": {
+  "title": "CSS-first (CSS sebagai sumber token, JS opsional)",
+  "summary": "Tampilan 100% dari CSS; nexora.js hanya menambah perintah slash, simpan pilihan, upload foto, loader & animasi.",
+  "files": [
+   "css/nexora.css  (atau css/modules/*.css bila ingin memilih sendiri)",
+   "js/nexora.registry.js",
+   "js/nexora.js",
+   "js/nexora.motion.js",
+   "js/nexora.particles.js (opsional: latar canvas interaktif)",
+   "js/nexora.lottie-pack.js (opsional)"
+  ],
+  "steps": [
+   "Muat css/nexora.css lalu skrip berurutan: nexora.registry.js, nexora.js, nexora.lottie-pack.js, nexora.motion.js, nexora.particles.js (opsional).",
+   "Panggil NX.init() sekali saat start; selesai. Tema, preset, dan latar sudah aktif.",
+   "Jalankan NX.run('/theme kosmik /tab material you') dari tombol/AI mana pun; NX.mountConsole(el) untuk kolom perintah siap pakai.",
+   "Bungkus APK dengan WebView/Capacitor bila perlu: tampilan tetap dari CSS yang sama."
+  ]
+ },
+ "semi": {
+  "title": "Semi / Hybrid (shell Compose + konten WebView ber-CSS)",
+  "summary": "Aplikasi tetap native (nav, top bar, pengaturan) sementara halaman web memakai CSS yang sama; NexoraWebBridge menyinkronkan tema.",
+  "files": [
+   "src/ui/theme/Themes.kt",
+   "src/ui/theme/ThemeIds.kt",
+   "src/ui/theme/ThemesExtra.kt",
+   "src/ui/theme/NexoraTheme.kt",
+   "src/ui/theme/ThemeSettings.kt",
+   "src/ui/theme/NxThemeStore.kt",
+   "src/ui/theme/NxTypography.kt",
+   "src/ui/presets/PresetEnums.kt",
+   "src/ui/presets/Shapes.kt",
+   "src/ui/components/Glass.kt",
+   "src/ui/components/MeshBackground.kt",
+   "src/ui/components/Motion.kt",
+   "src/ui/components/GlassTopBar.kt",
+   "src/ui/components/FloatingNav.kt",
+   "src/ui/components/NxTabBar.kt",
+   "src/ui/components/Inputs.kt",
+   "src/ui/components/EmptyStates.kt",
+   "src/ui/background/NexoraBackground.kt",
+   "src/ui/background/Particles.kt",
+   "src/ui/background/PhotoBackground.kt",
+   "src/ui/loaders/NxLoader.kt",
+   "src/ui/motion/NxMotion.kt",
+   "src/ui/motion/NxShapes.kt",
+   "src/ui/command/NxRegistry.kt",
+   "src/ui/command/NxCommand.kt",
+   "src/ui/command/NxCommandBar.kt",
+   "src/ui/demo/ThemeGalleryScreen.kt",
+   "lottie/*.json  ->  app/src/main/assets/lottie/",
+   "src/ui/bridge/NexoraWebBridge.kt",
+   "css/nexora.css  (atau css/modules/*.css bila ingin memilih sendiri)",
+   "js/nexora.registry.js",
+   "js/nexora.js (opsional di dalam WebView)"
+  ],
+  "steps": [
+   "Lakukan semua langkah target native.",
+   "Taruh css/nexora.css (dan js bila dipakai) di app/src/main/assets/web/ lalu muat halaman dengan WebViewAssetLoader.",
+   "Gunakan NexoraWebBridge.attach(webView, store): setiap perubahan tema di Compose otomatis menulis atribut data-nx-* ke halaman.",
+   "Jangan mengaktifkan akses file:// atau JS bridge untuk URL tak tepercaya; muat hanya aset lokal."
+  ]
+ }
+}

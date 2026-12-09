@@ -1,0 +1,196 @@
+[
+ {
+  "id": "auto",
+  "label": "Otomatis",
+  "desc": "Ikut motif tema",
+  "aliases": [
+   "tema",
+   "default"
+  ]
+ },
+ {
+  "id": "mesh",
+  "label": "Mesh",
+  "desc": "Gumpalan warna liquid",
+  "aliases": [
+   "liquid",
+   "blob"
+  ]
+ },
+ {
+  "id": "galaxy",
+  "label": "Galaxy",
+  "desc": "Bintang berkelip + bintang jatuh",
+  "aliases": [
+   "bintang",
+   "stars",
+   "kosmik",
+   "space",
+   "angkasa",
+   "constellation"
+  ]
+ },
+ {
+  "id": "petals",
+  "label": "Kelopak",
+  "desc": "Kelopak/daun berjatuhan",
+  "aliases": [
+   "sakura",
+   "daun",
+   "leaves",
+   "petal"
+  ]
+ },
+ {
+  "id": "rain",
+  "label": "Hujan",
+  "desc": "Hujan turun deras",
+  "aliases": [
+   "hujan",
+   "gerimis",
+   "drizzle"
+  ]
+ },
+ {
+  "id": "snow",
+  "label": "Salju",
+  "desc": "Salju turun pelan",
+  "aliases": [
+   "salju",
+   "es",
+   "winter"
+  ]
+ },
+ {
+  "id": "fireflies",
+  "label": "Kunang-kunang",
+  "desc": "Titik cahaya melayang acak",
+  "aliases": [
+   "kunang",
+   "kunang-kunang",
+   "firefly"
+  ]
+ },
+ {
+  "id": "orbs",
+  "label": "Orbs",
+  "desc": "Bola cahaya lembut mengambang",
+  "aliases": [
+   "particles",
+   "partikel",
+   "ambient",
+   "bola"
+  ]
+ },
+ {
+  "id": "hearts",
+  "label": "Hati",
+  "desc": "Hati melayang naik",
+  "aliases": [
+   "love",
+   "heart",
+   "cinta"
+  ]
+ },
+ {
+  "id": "bubbles",
+  "label": "Gelembung",
+  "desc": "Gelembung naik",
+  "aliases": [
+   "bubble",
+   "boba",
+   "busa"
+  ]
+ },
+ {
+  "id": "clouds",
+  "label": "Awan",
+  "desc": "Awan berarak",
+  "aliases": [
+   "cloud",
+   "marshmallow"
+  ]
+ },
+ {
+  "id": "waves",
+  "label": "Ombak",
+  "desc": "Gelombang laut berlapis",
+  "aliases": [
+   "laut",
+   "ocean",
+   "samudra",
+   "wave"
+  ]
+ },
+ {
+  "id": "scales",
+  "label": "Sisik",
+  "desc": "Pola sisik berkilau",
+  "aliases": [
+   "sisik-ular",
+   "scale",
+   "naga"
+  ]
+ },
+ {
+  "id": "batik",
+  "label": "Batik",
+  "desc": "Pola batik bergeser pelan",
+  "aliases": [
+   "kawung",
+   "parang"
+  ]
+ },
+ {
+  "id": "embers",
+  "label": "Bara",
+  "desc": "Percikan api naik",
+  "aliases": [
+   "api",
+   "fire",
+   "sparks",
+   "percikan"
+  ]
+ },
+ {
+  "id": "fruit",
+  "label": "Buah",
+  "desc": "Buah-buahan melayang",
+  "aliases": [
+   "buah",
+   "fruits",
+   "emoji"
+  ]
+ },
+ {
+  "id": "gradient",
+  "label": "Gradien",
+  "desc": "Gradien statis",
+  "aliases": [
+   "gradasi",
+   "linear"
+  ]
+ },
+ {
+  "id": "solid",
+  "label": "Polos",
+  "desc": "Warna latar polos",
+  "aliases": [
+   "polos",
+   "oled",
+   "hitam"
+  ]
+ },
+ {
+  "id": "photo",
+  "label": "Foto",
+  "desc": "Foto buatan sendiri sebagai latar",
+  "aliases": [
+   "gambar",
+   "image",
+   "upload",
+   "wallpaper",
+   "foto-kustom"
+  ]
+ }
+]

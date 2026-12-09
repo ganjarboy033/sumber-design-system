@@ -1,0 +1,170 @@
+[
+ {
+  "id": "google-dots",
+  "label": "Google Dots",
+  "desc": "4 titik warna melompat",
+  "aliases": [
+   "gdots",
+   "dots",
+   "titik",
+   "google"
+  ]
+ },
+ {
+  "id": "google-spinner",
+  "label": "Google Spinner",
+  "desc": "Busur 4 warna berputar",
+  "aliases": [
+   "gspinner",
+   "material-spinner",
+   "circular"
+  ]
+ },
+ {
+  "id": "ig-ring",
+  "label": "IG Ring",
+  "desc": "Cincin gradien senja berputar",
+  "aliases": [
+   "instagram",
+   "ig",
+   "story",
+   "cincin"
+  ]
+ },
+ {
+  "id": "fb-skeleton",
+  "label": "FB Skeleton",
+  "desc": "Kerangka shimmer avatar + baris teks",
+  "aliases": [
+   "facebook",
+   "fb",
+   "skeleton",
+   "shimmer"
+  ]
+ },
+ {
+  "id": "yt-bar",
+  "label": "YT Bar",
+  "desc": "Bilah progres merah di atas",
+  "aliases": [
+   "youtube",
+   "yt",
+   "bar",
+   "progress"
+  ]
+ },
+ {
+  "id": "wa-typing",
+  "label": "WA Typing",
+  "desc": "Tiga titik mengetik dalam gelembung",
+  "aliases": [
+   "whatsapp",
+   "wa",
+   "typing",
+   "ngetik"
+  ]
+ },
+ {
+  "id": "tg-arc",
+  "label": "TG Arc",
+  "desc": "Satu busur biru berputar",
+  "aliases": [
+   "telegram",
+   "tg",
+   "arc",
+   "busur"
+  ]
+ },
+ {
+  "id": "spotify-eq",
+  "label": "Spotify EQ",
+  "desc": "Equalizer 4 batang",
+  "aliases": [
+   "spotify",
+   "eq",
+   "equalizer",
+   "musik"
+  ]
+ },
+ {
+  "id": "tiktok-dots",
+  "label": "TikTok Dots",
+  "desc": "Dua titik cyan/merah bertukar",
+  "aliases": [
+   "tiktok",
+   "tt",
+   "duo"
+  ]
+ },
+ {
+  "id": "ios-ticks",
+  "label": "iOS Ticks",
+  "desc": "12 garis memudar berputar",
+  "aliases": [
+   "ios",
+   "ticks",
+   "apple",
+   "garis"
+  ]
+ },
+ {
+  "id": "pulse-ring",
+  "label": "Pulse Ring",
+  "desc": "Cincin berdenyut keluar",
+  "aliases": [
+   "pulse",
+   "denyut",
+   "ripple-ring"
+  ]
+ },
+ {
+  "id": "orbit",
+  "label": "Orbit",
+  "desc": "Planet mengorbit titik pusat",
+  "aliases": [
+   "planet",
+   "mengorbit"
+  ]
+ },
+ {
+  "id": "galaxy-swirl",
+  "label": "Galaxy Swirl",
+  "desc": "Pusaran galaksi berputar",
+  "aliases": [
+   "galaxy",
+   "spiral",
+   "pusaran",
+   "kosmik"
+  ]
+ },
+ {
+  "id": "heartbeat",
+  "label": "Heartbeat",
+  "desc": "Hati berdetak",
+  "aliases": [
+   "heart",
+   "hati",
+   "detak"
+  ]
+ },
+ {
+  "id": "fruit-bounce",
+  "label": "Fruit Bounce",
+  "desc": "Tiga buah memantul",
+  "aliases": [
+   "fruit",
+   "buah",
+   "bounce"
+  ]
+ },
+ {
+  "id": "wave-dots",
+  "label": "Wave Dots",
+  "desc": "Lima titik bergelombang",
+  "aliases": [
+   "wave",
+   "gelombang",
+   "titik-gelombang"
+  ]
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "heart-pop",
+  "label": "Heart Pop",
+  "desc": "Hati meletup + percikan",
+  "aliases": [
+   "love-pop",
+   "like",
+   "suka"
+  ]
+ },
+ {
+  "id": "check-success",
+  "label": "Check Success",
+  "desc": "Centang sukses menggambar diri",
+  "aliases": [
+   "success",
+   "centang",
+   "berhasil",
+   "ok"
+  ]
+ },
+ {
+  "id": "error-shake",
+  "label": "Error Shake",
+  "desc": "Silang merah bergetar",
+  "aliases": [
+   "error",
+   "gagal",
+   "silang"
+  ]
+ },
+ {
+  "id": "star-burst",
+  "label": "Star Burst",
+  "desc": "Bintang meledak radial",
+  "aliases": [
+   "burst",
+   "bintang",
+   "ledakan"
+  ]
+ },
+ {
+  "id": "confetti",
+  "label": "Confetti",
+  "desc": "Konfeti jatuh berwarna",
+  "aliases": [
+   "konfeti",
+   "perayaan",
+   "party"
+  ]
+ },
+ {
+  "id": "sparkle-twinkle",
+  "label": "Sparkle Twinkle",
+  "desc": "Kilau berkelip bergantian",
+  "aliases": [
+   "sparkle",
+   "kilau",
+   "twinkle"
+  ]
+ },
+ {
+  "id": "loading-orbit",
+  "label": "Loading Orbit",
+  "desc": "Tiga titik mengorbit",
+  "aliases": [
+   "orbit-loader",
+   "memuat"
+  ]
+ },
+ {
+  "id": "bubble-rise",
+  "label": "Bubble Rise",
+  "desc": "Gelembung naik",
+  "aliases": [
+   "bubble",
+   "gelembung"
+  ]
+ },
+ {
+  "id": "upload-arrow",
+  "label": "Upload Arrow",
+  "desc": "Panah unggah memantul",
+  "aliases": [
+   "upload",
+   "unggah",
+   "panah"
+  ]
+ },
+ {
+  "id": "petal-fall",
+  "label": "Petal Fall",
+  "desc": "Kelopak jatuh meliuk",
+  "aliases": [
+   "petal",
+   "kelopak",
+   "sakura"
+  ]
+ },
+ {
+  "id": "ripple",
+  "label": "Ripple",
+  "desc": "Tiga riak berurutan",
+  "aliases": [
+   "riak",
+   "air",
+   "water"
+  ]
+ },
+ {
+  "id": "heartbeat",
+  "label": "Heartbeat",
+  "desc": "Hati berdenyut loop",
+  "aliases": [
+   "detak",
+   "pulse-heart"
+  ]
+ }
+]

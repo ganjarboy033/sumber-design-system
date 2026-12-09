@@ -1,0 +1,3185 @@
+{
+ "version": 2,
+ "themes": [
+  {
+   "id": "liquid",
+   "name": "Liquid Glass",
+   "desc": "Kaca perak berkilau",
+   "category": "core",
+   "accent": "4F6BED",
+   "radius": 28,
+   "motif": "mesh",
+   "aliases": [
+    "liquid glass"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "CFD6E2",
+    "surface": "F4F7FC",
+    "variant": "E3E9F3",
+    "text": "141A26",
+    "muted": "566178",
+    "mesh1": "FFFFFF",
+    "mesh2": "9FB2D4",
+    "mesh3": "D8C9E6"
+   },
+   "dark": {
+    "bg": "0D1118",
+    "surface": "1A2130",
+    "variant": "232C3F",
+    "text": "EEF2FB",
+    "muted": "9AA6BF",
+    "mesh1": "3A4A7A",
+    "mesh2": "1D2A4A",
+    "mesh3": "5A3D78"
+   }
+  },
+  {
+   "id": "photos",
+   "name": "Google Foto",
+   "desc": "Bersih, putih, lavender",
+   "category": "core",
+   "accent": "7C4DFF",
+   "radius": 24,
+   "motif": "mesh",
+   "aliases": [
+    "google foto"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "FAF8FE",
+    "surface": "FFFFFF",
+    "variant": "F2EEF9",
+    "text": "181523",
+    "muted": "655F78",
+    "mesh1": "EDE7FF",
+    "mesh2": "E0F0FF",
+    "mesh3": "FDE7F3"
+   },
+   "dark": {
+    "bg": "110F18",
+    "surface": "1B1826",
+    "variant": "252134",
+    "text": "F5F3FF",
+    "muted": "A9A1C2",
+    "mesh1": "34255C",
+    "mesh2": "1A2A4A",
+    "mesh3": "4A1F3D"
+   }
+  },
+  {
+   "id": "material3",
+   "name": "Material 3",
+   "desc": "Dynamic color ala Android",
+   "category": "core",
+   "accent": "6750A4",
+   "radius": 28,
+   "motif": "mesh",
+   "aliases": [
+    "material 3"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "FEF7FF",
+    "surface": "FFFFFF",
+    "variant": "ECE6F0",
+    "text": "1D1B20",
+    "muted": "625B71",
+    "mesh1": "EADDFF",
+    "mesh2": "FFD8E4",
+    "mesh3": "D0E8FF"
+   },
+   "dark": {
+    "bg": "141218",
+    "surface": "211F26",
+    "variant": "2B2930",
+    "text": "E6E0E9",
+    "muted": "CAC4D0",
+    "mesh1": "4F378B",
+    "mesh2": "633B48",
+    "mesh3": "1F3A5C"
+   }
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "desc": "Hijau-ungu langit utara",
+   "category": "core",
+   "accent": "0EA5A4",
+   "radius": 30,
+   "motif": "galaxy",
+   "aliases": [
+    "aurora",
+    "aurora-borealis",
+    "langit-utara"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "E8F6F6",
+    "surface": "F7FDFD",
+    "variant": "D8EEEE",
+    "text": "0C2222",
+    "muted": "456767",
+    "mesh1": "A7F3D0",
+    "mesh2": "C4B5FD",
+    "mesh3": "A5F3FC"
+   },
+   "dark": {
+    "bg": "07141A",
+    "surface": "0F2229",
+    "variant": "163038",
+    "text": "E6FBFB",
+    "muted": "8FB7B9",
+    "mesh1": "0F766E",
+    "mesh2": "5B21B6",
+    "mesh3": "155E75"
+   }
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura",
+   "desc": "Pink lembut & hangat",
+   "category": "core",
+   "accent": "DB2777",
+   "radius": 30,
+   "motif": "petals",
+   "aliases": [
+    "sakura",
+    "pink-lembut"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "FDEEF4",
+    "surface": "FFF8FB",
+    "variant": "FBDFEB",
+    "text": "2A1019",
+    "muted": "7A4A5C",
+    "mesh1": "FBCFE8",
+    "mesh2": "FDE68A",
+    "mesh3": "E9D5FF"
+   },
+   "dark": {
+    "bg": "170B11",
+    "surface": "26121B",
+    "variant": "341A26",
+    "text": "FFEEF5",
+    "muted": "C79BB0",
+    "mesh1": "831843",
+    "mesh2": "7C2D12",
+    "mesh3": "581C87"
+   }
+  },
+  {
+   "id": "midnight",
+   "name": "Midnight OLED",
+   "desc": "Hitam pekat hemat baterai",
+   "category": "core",
+   "accent": "60A5FA",
+   "radius": 26,
+   "motif": "galaxy",
+   "aliases": [
+    "midnight oled",
+    "oled",
+    "midnight-oled"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "E9EEF7",
+    "surface": "F8FAFF",
+    "variant": "DDE5F3",
+    "text": "0B1220",
+    "muted": "4B5A75",
+    "mesh1": "BFDBFE",
+    "mesh2": "C7D2FE",
+    "mesh3": "E0E7FF"
+   },
+   "dark": {
+    "bg": "000000",
+    "surface": "0B0D12",
+    "variant": "14181F",
+    "text": "F2F6FF",
+    "muted": "8D98AD",
+    "mesh1": "1E3A8A",
+    "mesh2": "0F172A",
+    "mesh3": "312E81"
+   }
+  },
+  {
+   "id": "forest",
+   "name": "Forest",
+   "desc": "Hijau zamrud tenang",
+   "category": "core",
+   "accent": "059669",
+   "radius": 26,
+   "motif": "petals",
+   "aliases": [
+    "forest",
+    "hutan",
+    "zamrud"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "EAF5EE",
+    "surface": "F8FDF9",
+    "variant": "D9ECDF",
+    "text": "0F2218",
+    "muted": "4A6A57",
+    "mesh1": "BBF7D0",
+    "mesh2": "D9F99D",
+    "mesh3": "A7F3D0"
+   },
+   "dark": {
+    "bg": "07130C",
+    "surface": "102018",
+    "variant": "182D22",
+    "text": "E9FBEF",
+    "muted": "93B9A2",
+    "mesh1": "14532D",
+    "mesh2": "365314",
+    "mesh3": "134E4A"
+   }
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset",
+   "desc": "Jingga senja menyala",
+   "category": "core",
+   "accent": "EA580C",
+   "radius": 30,
+   "motif": "mesh",
+   "aliases": [
+    "sunset",
+    "senja"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "core",
+   "light": {
+    "bg": "FFF1E6",
+    "surface": "FFFAF5",
+    "variant": "FFE2CC",
+    "text": "2A1508",
+    "muted": "7F5A43",
+    "mesh1": "FED7AA",
+    "mesh2": "FECDD3",
+    "mesh3": "FDE68A"
+   },
+   "dark": {
+    "bg": "170D07",
+    "surface": "27150B",
+    "variant": "361E10",
+    "text": "FFF1E6",
+    "muted": "C9A58B",
+    "mesh1": "9A3412",
+    "mesh2": "9F1239",
+    "mesh3": "854D0E"
+   }
+  },
+  {
+   "id": "kosmik",
+   "name": "Kosmik",
+   "desc": "Ungu angkasa dalam",
+   "category": "galaxy",
+   "accent": "6D28D9",
+   "radius": 28,
+   "motif": "galaxy",
+   "aliases": [
+    "kosmik",
+    "cosmic",
+    "kosmos",
+    "cosmos",
+    "angkasa"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "EDE8FF",
+    "surface": "F8F7FF",
+    "variant": "E0D8FF",
+    "text": "0C0919",
+    "muted": "625E70",
+    "mesh1": "DDD6FE",
+    "mesh2": "BFDBFE",
+    "mesh3": "F5D0FE"
+   },
+   "dark": {
+    "bg": "0C0919",
+    "surface": "15102B",
+    "variant": "201842",
+    "text": "F6F4FF",
+    "muted": "8A8895",
+    "mesh1": "2E2362",
+    "mesh2": "223F62",
+    "mesh3": "562362"
+   }
+  },
+  {
+   "id": "nebula",
+   "name": "Nebula",
+   "desc": "Kabut magenta-cyan",
+   "category": "galaxy",
+   "accent": "A21CAF",
+   "radius": 30,
+   "motif": "galaxy",
+   "aliases": [
+    "nebula",
+    "kabut"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F6EEFF",
+    "surface": "FCF9FF",
+    "variant": "F0E1FE",
+    "text": "130D19",
+    "muted": "696370",
+    "mesh1": "F0ABFC",
+    "mesh2": "67E8F9",
+    "mesh3": "A5B4FC"
+   },
+   "dark": {
+    "bg": "130D19",
+    "surface": "21162B",
+    "variant": "322242",
+    "text": "FBF6FF",
+    "muted": "908B95",
+    "mesh1": "582361",
+    "mesh2": "245A61",
+    "mesh3": "232E61"
+   }
+  },
+  {
+   "id": "andromeda",
+   "name": "Andromeda",
+   "desc": "Indigo galaksi spiral",
+   "category": "galaxy",
+   "accent": "4338CA",
+   "radius": 28,
+   "motif": "galaxy",
+   "aliases": [
+    "andromeda"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "E9EAFD",
+    "surface": "F7F7FE",
+    "variant": "DADAFC",
+    "text": "0A0A18",
+    "muted": "5F5F6F",
+    "mesh1": "C7D2FE",
+    "mesh2": "93C5FD",
+    "mesh3": "DDD6FE"
+   },
+   "dark": {
+    "bg": "0A0A18",
+    "surface": "111129",
+    "variant": "1A1B3F",
+    "text": "F4F4FE",
+    "muted": "888894",
+    "mesh1": "222F62",
+    "mesh2": "224062",
+    "mesh3": "2E2362"
+   }
+  },
+  {
+   "id": "supernova",
+   "name": "Supernova",
+   "desc": "Ledakan jingga-merah bintang",
+   "category": "galaxy",
+   "accent": "C2410C",
+   "radius": 26,
+   "motif": "embers",
+   "aliases": [
+    "supernova",
+    "ledakan"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEEBDE",
+    "surface": "FFF8F3",
+    "variant": "FEDDC7",
+    "text": "190B02",
+    "muted": "706056",
+    "mesh1": "FDBA74",
+    "mesh2": "FCA5A5",
+    "mesh3": "FDE68A"
+   },
+   "dark": {
+    "bg": "190B02",
+    "surface": "2A1404",
+    "variant": "411E06",
+    "text": "FFF5EF",
+    "muted": "958982",
+    "mesh1": "634322",
+    "mesh2": "612323",
+    "mesh3": "625622"
+   }
+  },
+  {
+   "id": "bimasakti",
+   "name": "Bima Sakti",
+   "desc": "Pita susu bintang malam",
+   "category": "galaxy",
+   "accent": "1D4ED8",
+   "radius": 28,
+   "motif": "galaxy",
+   "aliases": [
+    "bima sakti",
+    "milkyway",
+    "milky-way",
+    "bima-sakti"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "E4E8FA",
+    "surface": "F5F7FD",
+    "variant": "D0D8F6",
+    "text": "060916",
+    "muted": "636776",
+    "mesh1": "BFDBFE",
+    "mesh2": "FDE68A",
+    "mesh3": "C4B5FD"
+   },
+   "dark": {
+    "bg": "060916",
+    "surface": "0A0F25",
+    "variant": "0F1839",
+    "text": "F1F4FC",
+    "muted": "858892",
+    "mesh1": "223F62",
+    "mesh2": "625622",
+    "mesh3": "302362"
+   }
+  },
+  {
+   "id": "eclipse",
+   "name": "Eklips",
+   "desc": "Hitam pekat, korona emas",
+   "category": "galaxy",
+   "accent": "92400E",
+   "radius": 26,
+   "motif": "galaxy",
+   "aliases": [
+    "eklips",
+    "eclipse",
+    "gerhana"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "ECEBEA",
+    "surface": "F8F8F8",
+    "variant": "DFDDDC",
+    "text": "0C0B0B",
+    "muted": "616060",
+    "mesh1": "FDE68A",
+    "mesh2": "FCD34D",
+    "mesh3": "E7E5E4"
+   },
+   "dark": {
+    "bg": "000000",
+    "surface": "0C0A09",
+    "variant": "1C1917",
+    "text": "F6F5F5",
+    "muted": "858484",
+    "mesh1": "625622",
+    "mesh2": "625322",
+    "mesh3": "5B3A29"
+   }
+  },
+  {
+   "id": "stardust",
+   "name": "Stardust",
+   "desc": "Debu bintang berkilau",
+   "category": "galaxy",
+   "accent": "7E22CE",
+   "radius": 30,
+   "motif": "galaxy",
+   "aliases": [
+    "stardust",
+    "debu-bintang"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F3E7FE",
+    "surface": "FBF6FF",
+    "variant": "EAD6FD",
+    "text": "110819",
+    "muted": "675D70",
+    "mesh1": "E9D5FF",
+    "mesh2": "FBCFE8",
+    "mesh3": "BAE6FD"
+   },
+   "dark": {
+    "bg": "110819",
+    "surface": "1D0E2A",
+    "variant": "2C1640",
+    "text": "F9F3FE",
+    "muted": "8E8795",
+    "mesh1": "412163",
+    "mesh2": "5E2646",
+    "mesh3": "234C62"
+   }
+  },
+  {
+   "id": "pulsar",
+   "name": "Pulsar",
+   "desc": "Cyan neon berdenyut",
+   "category": "galaxy",
+   "accent": "0E7490",
+   "radius": 26,
+   "motif": "galaxy",
+   "aliases": [
+    "pulsar"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "DCF5F9",
+    "surface": "F3FBFD",
+    "variant": "C3EDF5",
+    "text": "011215",
+    "muted": "54686C",
+    "mesh1": "A5F3FC",
+    "mesh2": "67E8F9",
+    "mesh3": "818CF8"
+   },
+   "dark": {
+    "bg": "011215",
+    "surface": "011F24",
+    "variant": "022F37",
+    "text": "EEFAFC",
+    "muted": "818F92",
+    "mesh1": "235B61",
+    "mesh2": "245A61",
+    "mesh3": "252A60"
+   }
+  },
+  {
+   "id": "cute",
+   "name": "Cute",
+   "desc": "Pink pastel manis",
+   "category": "cute",
+   "accent": "BE185D",
+   "radius": 36,
+   "motif": "hearts",
+   "aliases": [
+    "cute",
+    "imut",
+    "kawaii",
+    "lucu"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEF3F9",
+    "surface": "FFFBFD",
+    "variant": "FEEAF5",
+    "text": "191115",
+    "muted": "70676C",
+    "mesh1": "FECDD3",
+    "mesh2": "FBCFE8",
+    "mesh3": "E9D5FF"
+   },
+   "dark": {
+    "bg": "191115",
+    "surface": "2A1D24",
+    "variant": "412C37",
+    "text": "FFF9FC",
+    "muted": "958E92",
+    "mesh1": "62222A",
+    "mesh2": "5E2646",
+    "mesh3": "412163"
+   }
+  },
+  {
+   "id": "cuty",
+   "name": "Cuty Candy",
+   "desc": "Permen bubblegum riang",
+   "category": "cute",
+   "accent": "7E22CE",
+   "radius": 40,
+   "motif": "bubbles",
+   "aliases": [
+    "cuty candy",
+    "cuty-candy",
+    "candy",
+    "permen"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FDF3FF",
+    "surface": "FEFBFF",
+    "variant": "FBEBFE",
+    "text": "181119",
+    "muted": "6F6770",
+    "mesh1": "FED7AA",
+    "mesh2": "BAE6FD",
+    "mesh3": "FBCFE8"
+   },
+   "dark": {
+    "bg": "181119",
+    "surface": "291D2B",
+    "variant": "3E2C42",
+    "text": "FEF9FF",
+    "muted": "948E95",
+    "mesh1": "634522",
+    "mesh2": "234C62",
+    "mesh3": "5E2646"
+   }
+  },
+  {
+   "id": "boba",
+   "name": "Boba",
+   "desc": "Susu teh dan mutiara",
+   "category": "cute",
+   "accent": "92400E",
+   "radius": 32,
+   "motif": "bubbles",
+   "aliases": [
+    "boba",
+    "bubble-tea",
+    "milk-tea"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F9F4EF",
+    "surface": "FDFBF9",
+    "variant": "F5EDE3",
+    "text": "15120E",
+    "muted": "6C6864",
+    "mesh1": "FDE6C8",
+    "mesh2": "E7D3B8",
+    "mesh3": "FBD5D5"
+   },
+   "dark": {
+    "bg": "15120E",
+    "surface": "241E17",
+    "variant": "382F24",
+    "text": "FCFAF7",
+    "muted": "928F8C",
+    "mesh1": "614623",
+    "mesh2": "5B4629",
+    "mesh3": "5E2727"
+   }
+  },
+  {
+   "id": "marshmallow",
+   "name": "Marshmallow",
+   "desc": "Putih empuk berawan",
+   "category": "cute",
+   "accent": "3B63D9",
+   "radius": 36,
+   "motif": "clouds",
+   "aliases": [
+    "marshmallow",
+    "awan-empuk"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F6F9FF",
+    "surface": "FCFDFF",
+    "variant": "F0F5FF",
+    "text": "131519",
+    "muted": "696C70",
+    "mesh1": "DBEAFE",
+    "mesh2": "FBCFE8",
+    "mesh3": "FEF3C7"
+   },
+   "dark": {
+    "bg": "131519",
+    "surface": "20252B",
+    "variant": "323842",
+    "text": "FBFCFF",
+    "muted": "909295",
+    "mesh1": "233E62",
+    "mesh2": "5E2646",
+    "mesh3": "625522"
+   }
+  },
+  {
+   "id": "rorokidul",
+   "name": "Nyi Roro Kidul",
+   "desc": "Samudra selatan zamrud dan emas",
+   "category": "nusantara",
+   "accent": "047857",
+   "radius": 30,
+   "motif": "waves",
+   "aliases": [
+    "nyi roro kidul",
+    "roro-kidul",
+    "nyi-roro-kidul",
+    "nyi-roro",
+    "ratu-kidul",
+    "laut-selatan",
+    "kidul"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "DEF5ED",
+    "surface": "F3FCF9",
+    "variant": "C6EEE1",
+    "text": "02120D",
+    "muted": "566862",
+    "mesh1": "A7F3D0",
+    "mesh2": "99F6E4",
+    "mesh3": "FDE68A"
+   },
+   "dark": {
+    "bg": "02130E",
+    "surface": "072019",
+    "variant": "0D2E24",
+    "text": "EEFAF6",
+    "muted": "81908B",
+    "mesh1": "0B6B50",
+    "mesh2": "115E59",
+    "mesh3": "7A5A12"
+   }
+  },
+  {
+   "id": "blorong",
+   "name": "Nyi Blorong",
+   "desc": "Sisik ular emas dan marun",
+   "category": "nusantara",
+   "accent": "9F1239",
+   "radius": 26,
+   "motif": "scales",
+   "aliases": [
+    "nyi blorong",
+    "nyi-blorong",
+    "ular-emas",
+    "sisik"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "EDDFDF",
+    "surface": "F9F4F4",
+    "variant": "E0C9C9",
+    "text": "0D0303",
+    "muted": "6B5F5F",
+    "mesh1": "FCD34D",
+    "mesh2": "6EE7B7",
+    "mesh3": "FDA4AF"
+   },
+   "dark": {
+    "bg": "12060A",
+    "surface": "1F0C12",
+    "variant": "2E1219",
+    "text": "F6EFEF",
+    "muted": "8D8486",
+    "mesh1": "7A5A12",
+    "mesh2": "0F5B45",
+    "mesh3": "7F1D3A"
+   }
+  },
+  {
+   "id": "batiksogan",
+   "name": "Batik Sogan",
+   "desc": "Cokelat soga dan emas keraton",
+   "category": "nusantara",
+   "accent": "7C4A1E",
+   "radius": 22,
+   "motif": "batik",
+   "aliases": [
+    "batik sogan",
+    "batik",
+    "sogan",
+    "keraton"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F2E9DC",
+    "surface": "FAF7F3",
+    "variant": "E8D9C3",
+    "text": "100A01",
+    "muted": "665F54",
+    "mesh1": "E7D3B0",
+    "mesh2": "F3E3C3",
+    "mesh3": "D6B88A"
+   },
+   "dark": {
+    "bg": "100A01",
+    "surface": "1B1101",
+    "variant": "2A1902",
+    "text": "F8F4EE",
+    "muted": "8D8881",
+    "mesh1": "5B4929",
+    "mesh2": "5B4B29",
+    "mesh3": "5B4829"
+   }
+  },
+  {
+   "id": "wayang",
+   "name": "Wayang Malam",
+   "desc": "Siluet gelap, lampu blencong",
+   "category": "nusantara",
+   "accent": "9A3412",
+   "radius": 24,
+   "motif": "embers",
+   "aliases": [
+    "wayang malam",
+    "wayang-kulit",
+    "blencong"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "ECE3DD",
+    "surface": "F8F5F3",
+    "variant": "DFCFC5",
+    "text": "0C0501",
+    "muted": "6A625D",
+    "mesh1": "FDBA74",
+    "mesh2": "FDE047",
+    "mesh3": "D6D3D1"
+   },
+   "dark": {
+    "bg": "0E0805",
+    "surface": "1A100A",
+    "variant": "271810",
+    "text": "F6F1EE",
+    "muted": "8B8683",
+    "mesh1": "634322",
+    "mesh2": "635822",
+    "mesh3": "5B3D29"
+   }
+  },
+  {
+   "id": "strawberry",
+   "name": "Stroberi",
+   "desc": "Merah manis segar",
+   "category": "fruit",
+   "accent": "BE123C",
+   "radius": 32,
+   "motif": "fruit",
+   "aliases": [
+    "stroberi",
+    "stroberi",
+    "strawberi"
+   ],
+   "fruits": [
+    "🍓",
+    "🌸",
+    "🍒"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEEBEE",
+    "surface": "FFF8F9",
+    "variant": "FEDDE2",
+    "text": "190B0D",
+    "muted": "706063",
+    "mesh1": "FECDD3",
+    "mesh2": "FCA5A5",
+    "mesh3": "FBCFE8"
+   },
+   "dark": {
+    "bg": "190B0D",
+    "surface": "2B1317",
+    "variant": "411D23",
+    "text": "FFF5F6",
+    "muted": "95898B",
+    "mesh1": "62222A",
+    "mesh2": "612323",
+    "mesh3": "5E2646"
+   }
+  },
+  {
+   "id": "mango",
+   "name": "Mangga",
+   "desc": "Kuning-jingga tropis",
+   "category": "fruit",
+   "accent": "B45309",
+   "radius": 32,
+   "motif": "fruit",
+   "aliases": [
+    "mangga",
+    "mangga"
+   ],
+   "fruits": [
+    "🥭",
+    "🍋",
+    "🍊"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEF6E0",
+    "surface": "FFFCF4",
+    "variant": "FEF0CA",
+    "text": "191304",
+    "muted": "706958",
+    "mesh1": "FDE68A",
+    "mesh2": "FDBA74",
+    "mesh3": "BEF264"
+   },
+   "dark": {
+    "bg": "191304",
+    "surface": "2B2006",
+    "variant": "413209",
+    "text": "FFFBF0",
+    "muted": "959083",
+    "mesh1": "625622",
+    "mesh2": "634322",
+    "mesh3": "4A5E26"
+   }
+  },
+  {
+   "id": "watermelon",
+   "name": "Semangka",
+   "desc": "Merah-hijau segar",
+   "category": "fruit",
+   "accent": "BE1D4E",
+   "radius": 32,
+   "motif": "fruit",
+   "aliases": [
+    "semangka",
+    "semangka"
+   ],
+   "fruits": [
+    "🍉",
+    "🍏",
+    "🍓"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEEBEE",
+    "surface": "FFF8F9",
+    "variant": "FEDDE2",
+    "text": "190B0D",
+    "muted": "706063",
+    "mesh1": "FCA5A5",
+    "mesh2": "BBF7D0",
+    "mesh3": "FBCFE8"
+   },
+   "dark": {
+    "bg": "190B0D",
+    "surface": "2B1317",
+    "variant": "411D23",
+    "text": "FFF5F6",
+    "muted": "95898B",
+    "mesh1": "612323",
+    "mesh2": "285C3A",
+    "mesh3": "5E2646"
+   }
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon",
+   "desc": "Kuning asam cerah",
+   "category": "fruit",
+   "accent": "8A5A00",
+   "radius": 30,
+   "motif": "fruit",
+   "aliases": [
+    "lemon"
+   ],
+   "fruits": [
+    "🍋",
+    "🌼",
+    "🍏"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEF8DE",
+    "surface": "FFFCF3",
+    "variant": "FEF3C7",
+    "text": "191402",
+    "muted": "706B56",
+    "mesh1": "FEF08A",
+    "mesh2": "BEF264",
+    "mesh3": "FDE68A"
+   },
+   "dark": {
+    "bg": "191402",
+    "surface": "2B2304",
+    "variant": "413505",
+    "text": "FFFBEF",
+    "muted": "959182",
+    "mesh1": "635B22",
+    "mesh2": "4A5E26",
+    "mesh3": "625622"
+   }
+  },
+  {
+   "id": "blueberry",
+   "name": "Blueberry",
+   "desc": "Biru keunguan pekat",
+   "category": "fruit",
+   "accent": "3730A3",
+   "radius": 30,
+   "motif": "fruit",
+   "aliases": [
+    "blueberry"
+   ],
+   "fruits": [
+    "🫐",
+    "🍇",
+    "❄️"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "E9EAFD",
+    "surface": "F7F7FE",
+    "variant": "DADAFC",
+    "text": "0A0A18",
+    "muted": "5F5F6F",
+    "mesh1": "C7D2FE",
+    "mesh2": "DDD6FE",
+    "mesh3": "BFDBFE"
+   },
+   "dark": {
+    "bg": "0A0A18",
+    "surface": "111129",
+    "variant": "1A1B3F",
+    "text": "F4F4FE",
+    "muted": "888894",
+    "mesh1": "222F62",
+    "mesh2": "2E2362",
+    "mesh3": "223F62"
+   }
+  },
+  {
+   "id": "grape",
+   "name": "Anggur",
+   "desc": "Ungu manis berembun",
+   "category": "fruit",
+   "accent": "7E22CE",
+   "radius": 30,
+   "motif": "fruit",
+   "aliases": [
+    "anggur",
+    "anggur"
+   ],
+   "fruits": [
+    "🍇",
+    "🫐",
+    "🌸"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F3E7FE",
+    "surface": "FBF6FF",
+    "variant": "EAD6FD",
+    "text": "110819",
+    "muted": "675D70",
+    "mesh1": "E9D5FF",
+    "mesh2": "DDD6FE",
+    "mesh3": "FBCFE8"
+   },
+   "dark": {
+    "bg": "110819",
+    "surface": "1D0E2A",
+    "variant": "2C1640",
+    "text": "F9F3FE",
+    "muted": "8E8795",
+    "mesh1": "412163",
+    "mesh2": "2E2362",
+    "mesh3": "5E2646"
+   }
+  },
+  {
+   "id": "orange",
+   "name": "Jeruk",
+   "desc": "Jingga segar",
+   "category": "fruit",
+   "accent": "C2410C",
+   "radius": 30,
+   "motif": "fruit",
+   "aliases": [
+    "jeruk",
+    "jeruk"
+   ],
+   "fruits": [
+    "🍊",
+    "🍋",
+    "🌼"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FEF0E4",
+    "surface": "FFFAF5",
+    "variant": "FEE5D0",
+    "text": "190F06",
+    "muted": "70655A",
+    "mesh1": "FED7AA",
+    "mesh2": "FDE68A",
+    "mesh3": "FECACA"
+   },
+   "dark": {
+    "bg": "190F06",
+    "surface": "2B190A",
+    "variant": "412610",
+    "text": "FFF7F1",
+    "muted": "958C85",
+    "mesh1": "634522",
+    "mesh2": "625622",
+    "mesh3": "622222"
+   }
+  },
+  {
+   "id": "avocado",
+   "name": "Alpukat",
+   "desc": "Hijau lembut berlemak",
+   "category": "fruit",
+   "accent": "3F6212",
+   "radius": 30,
+   "motif": "fruit",
+   "aliases": [
+    "alpukat",
+    "alpukat",
+    "avokad"
+   ],
+   "fruits": [
+    "🥑",
+    "🥬",
+    "🍋"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "EEF8DE",
+    "surface": "F9FCF3",
+    "variant": "E1F3C7",
+    "text": "0D1402",
+    "muted": "636B56",
+    "mesh1": "D9F99D",
+    "mesh2": "BBF7D0",
+    "mesh3": "FEF08A"
+   },
+   "dark": {
+    "bg": "0D1402",
+    "surface": "162304",
+    "variant": "223506",
+    "text": "F6FBEF",
+    "muted": "8B9182",
+    "mesh1": "4B6025",
+    "mesh2": "285C3A",
+    "mesh3": "635B22"
+   }
+  },
+  {
+   "id": "dragonfruit",
+   "name": "Buah Naga",
+   "desc": "Magenta cerah, biji hitam",
+   "category": "fruit",
+   "accent": "A21CAF",
+   "radius": 32,
+   "motif": "fruit",
+   "aliases": [
+    "buah naga",
+    "buah-naga",
+    "pitaya"
+   ],
+   "fruits": [
+    "🥝",
+    "🌸",
+    "🍓"
+   ],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "FCECFE",
+    "surface": "FEF8FF",
+    "variant": "F9DFFE",
+    "text": "170C19",
+    "muted": "6E6170",
+    "mesh1": "FBCFE8",
+    "mesh2": "F5D0FE",
+    "mesh3": "D9F99D"
+   },
+   "dark": {
+    "bg": "170C19",
+    "surface": "27152A",
+    "variant": "3C1F41",
+    "text": "FDF6FF",
+    "muted": "938A95",
+    "mesh1": "5E2646",
+    "mesh2": "562362",
+    "mesh3": "4B6025"
+   }
+  },
+  {
+   "id": "clearglass",
+   "name": "Transparan",
+   "desc": "Kaca bening, foto tetap terlihat",
+   "category": "transparent",
+   "accent": "1D4ED8",
+   "radius": 28,
+   "motif": "mesh",
+   "aliases": [
+    "transparan",
+    "bening",
+    "clear",
+    "transparent"
+   ],
+   "fruits": [],
+   "suggestedAlpha": 0.18,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F0F2F5",
+    "surface": "FAFAFB",
+    "variant": "E5E9EE",
+    "text": "0F1012",
+    "muted": "656668",
+    "mesh1": "FFFFFF",
+    "mesh2": "DBEAFE",
+    "mesh3": "E0E7FF"
+   },
+   "dark": {
+    "bg": "0F1012",
+    "surface": "191C1F",
+    "variant": "262A30",
+    "text": "F8F9FA",
+    "muted": "8D8E8F",
+    "mesh1": "5B2929",
+    "mesh2": "233E62",
+    "mesh3": "213063"
+   }
+  },
+  {
+   "id": "frosted",
+   "name": "Frosted",
+   "desc": "Kaca buram putih susu",
+   "category": "transparent",
+   "accent": "0369A1",
+   "radius": 28,
+   "motif": "mesh",
+   "aliases": [
+    "frosted",
+    "buram",
+    "frost"
+   ],
+   "fruits": [],
+   "suggestedAlpha": 0.42,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "F8F9FB",
+    "surface": "FCFDFE",
+    "variant": "F3F5F8",
+    "text": "141516",
+    "muted": "6B6C6D",
+    "mesh1": "F8FAFC",
+    "mesh2": "E0F2FE",
+    "mesh3": "EDE9FE"
+   },
+   "dark": {
+    "bg": "141516",
+    "surface": "232426",
+    "variant": "35373A",
+    "text": "FBFCFD",
+    "muted": "919293",
+    "mesh1": "29425B",
+    "mesh2": "234961",
+    "mesh3": "302461"
+   }
+  },
+  {
+   "id": "cyberpunk",
+   "name": "Cyberpunk",
+   "desc": "Neon pink-cyan di malam kota",
+   "category": "other",
+   "accent": "BE185D",
+   "radius": 20,
+   "motif": "galaxy",
+   "aliases": [
+    "cyberpunk",
+    "cyber",
+    "neon"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "DDF2FC",
+    "surface": "F3FAFE",
+    "variant": "C5E9FA",
+    "text": "011017",
+    "muted": "55666E",
+    "mesh1": "F9A8D4",
+    "mesh2": "67E8F9",
+    "mesh3": "FDE047"
+   },
+   "dark": {
+    "bg": "070712",
+    "surface": "0E0E22",
+    "variant": "171734",
+    "text": "EEF9FD",
+    "muted": "848A91",
+    "mesh1": "9D174D",
+    "mesh2": "0E7490",
+    "mesh3": "4C1D95"
+   }
+  },
+  {
+   "id": "matcha",
+   "name": "Matcha",
+   "desc": "Hijau teh lembut",
+   "category": "other",
+   "accent": "4D7C0F",
+   "radius": 28,
+   "motif": "petals",
+   "aliases": [
+    "matcha",
+    "teh-hijau",
+    "green-tea"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "EEF3EF",
+    "surface": "F9FBF9",
+    "variant": "E1EAE3",
+    "text": "0D110E",
+    "muted": "636764",
+    "mesh1": "D9F99D",
+    "mesh2": "FEF3C7",
+    "mesh3": "BBF7D0"
+   },
+   "dark": {
+    "bg": "0D110E",
+    "surface": "161D18",
+    "variant": "222C24",
+    "text": "F6F9F7",
+    "muted": "8B8E8C",
+    "mesh1": "4B6025",
+    "mesh2": "625522",
+    "mesh3": "285C3A"
+   }
+  },
+  {
+   "id": "samudra",
+   "name": "Samudra",
+   "desc": "Biru laut dalam",
+   "category": "other",
+   "accent": "0369A1",
+   "radius": 28,
+   "motif": "bubbles",
+   "aliases": [
+    "samudra",
+    "ocean",
+    "laut",
+    "biru-laut"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": null,
+   "origin": "extra",
+   "light": {
+    "bg": "E3F6FE",
+    "surface": "F5FCFF",
+    "variant": "CFEFFD",
+    "text": "061319",
+    "muted": "5A6970",
+    "mesh1": "BAE6FD",
+    "mesh2": "A5F3FC",
+    "mesh3": "C7D2FE"
+   },
+   "dark": {
+    "bg": "061319",
+    "surface": "0A202A",
+    "variant": "0F3140",
+    "text": "F1FAFF",
+    "muted": "859095",
+    "mesh1": "234C62",
+    "mesh2": "235B61",
+    "mesh3": "222F62"
+   }
+  },
+  {
+   "id": "mori",
+   "name": "Mori Ink",
+   "desc": "Kertas krem & tinta hitam, sudut tajam",
+   "category": "mori",
+   "accent": "1A1917",
+   "radius": 4,
+   "motif": "galaxy",
+   "aliases": [
+    "mori ink",
+    "mori",
+    "mori-ink",
+    "tinta",
+    "kertas-krem"
+   ],
+   "fruits": [],
+   "suggestedAlpha": null,
+   "accentDark": "F8F8FA",
+   "origin": "extra",
+   "light": {
+    "bg": "FFFBF2",
+    "surface": "F7F3E9",
+    "variant": "E9E3D3",
+    "text": "1A1917",
+    "muted": "6E6A64",
+    "mesh1": "F3EDDC",
+    "mesh2": "EAE3D0",
+    "mesh3": "F7F1E2"
+   },
+   "dark": {
+    "bg": "141416",
+    "surface": "1E1E22",
+    "variant": "26262B",
+    "text": "F8F8FA",
+    "muted": "94949E",
+    "mesh1": "22222A",
+    "mesh2": "1B1B20",
+    "mesh3": "2A2A32"
+   }
+  }
+ ],
+ "mode": [
+  {
+   "id": "system",
+   "label": "Sistem",
+   "desc": "Ikuti sistem",
+   "aliases": [
+    "auto",
+    "otomatis"
+   ]
+  },
+  {
+   "id": "light",
+   "label": "Terang",
+   "desc": "Mode terang",
+   "aliases": [
+    "siang",
+    "putih"
+   ]
+  },
+  {
+   "id": "dark",
+   "label": "Gelap",
+   "desc": "Mode gelap",
+   "aliases": [
+    "malam",
+    "hitam"
+   ]
+  }
+ ],
+ "glass": [
+  {
+   "id": "off",
+   "label": "Off",
+   "desc": "Tanpa blur, kartu solid",
+   "aliases": [
+    "mati",
+    "none",
+    "solid"
+   ]
+  },
+  {
+   "id": "subtle",
+   "label": "Subtle",
+   "desc": "Alpha .92 + blur 8px (web)",
+   "aliases": [
+    "halus",
+    "tipis"
+   ]
+  },
+  {
+   "id": "deep",
+   "label": "Deep",
+   "desc": "Alpha .84 + blur 14px (web)",
+   "aliases": [
+    "dalam",
+    "tebal"
+   ]
+  }
+ ],
+ "surface": [
+  {
+   "id": "glass",
+   "label": "Liquid Glass",
+   "desc": "Kaca translusen + kilau diagonal (gaya asli Nexora)",
+   "aliases": [
+    "kaca",
+    "liquid",
+    "ios",
+    "frosted-glass"
+   ]
+  },
+  {
+   "id": "material-you",
+   "label": "Material You",
+   "desc": "Tonal lembut, tanpa border",
+   "aliases": [
+    "material",
+    "m3",
+    "you",
+    "materialyou",
+    "tonal"
+   ]
+  },
+  {
+   "id": "flat",
+   "label": "Flat",
+   "desc": "Datar dan bersih",
+   "aliases": [
+    "datar",
+    "minimal",
+    "plain"
+   ]
+  },
+  {
+   "id": "neumorph",
+   "label": "Neumorph",
+   "desc": "Timbul-lembut dua bayangan",
+   "aliases": [
+    "neumorphism",
+    "soft-ui",
+    "soft"
+   ]
+  },
+  {
+   "id": "3d",
+   "label": "3D Key",
+   "desc": "Tebal bertingkat, tenggelam saat ditekan",
+   "aliases": [
+    "three-d",
+    "threed",
+    "3-d",
+    "timbul",
+    "tombol-3d"
+   ]
+  },
+  {
+   "id": "outline",
+   "label": "Outline",
+   "desc": "Hanya garis tepi",
+   "aliases": [
+    "garis",
+    "border",
+    "wire"
+   ]
+  },
+  {
+   "id": "clay",
+   "label": "Clay",
+   "desc": "Empuk seperti tanah liat, highlight dalam",
+   "aliases": [
+    "claymorphism",
+    "empuk",
+    "plastisin"
+   ]
+  },
+  {
+   "id": "transparent",
+   "label": "Transparan",
+   "desc": "Nyaris bening di atas foto",
+   "aliases": [
+    "bening",
+    "clear",
+    "transparan"
+   ]
+  },
+  {
+   "id": "solid",
+   "label": "Solid",
+   "desc": "Warna penuh tanpa tembus pandang",
+   "aliases": [
+    "opaque",
+    "padat"
+   ]
+  },
+  {
+   "id": "neon",
+   "label": "Neon",
+   "desc": "Tepi menyala",
+   "aliases": [
+    "glow",
+    "cyber",
+    "menyala"
+   ]
+  }
+ ],
+ "tab": [
+  {
+   "id": "glass-float",
+   "label": "Glass Float",
+   "desc": "Kapsul kaca melayang dengan indikator bergeser (asli Nexora)",
+   "aliases": [
+    "glass",
+    "float",
+    "floating",
+    "ios",
+    "kapsul"
+   ]
+  },
+  {
+   "id": "material-you",
+   "label": "Material You",
+   "desc": "Bar tonal, indikator pil di belakang ikon",
+   "aliases": [
+    "material",
+    "m3",
+    "you",
+    "materialyou"
+   ]
+  },
+  {
+   "id": "3d",
+   "label": "3D Keys",
+   "desc": "Tombol timbul yang tenggelam saat aktif",
+   "aliases": [
+    "three-d",
+    "threed",
+    "key",
+    "keys"
+   ]
+  },
+  {
+   "id": "neumorph",
+   "label": "Neumorph",
+   "desc": "Timbul dan tenggelam lembut",
+   "aliases": [
+    "soft",
+    "neumorphism"
+   ]
+  },
+  {
+   "id": "underline",
+   "label": "Underline",
+   "desc": "Garis bawah yang bergeser",
+   "aliases": [
+    "garis",
+    "line",
+    "bottom-line"
+   ]
+  },
+  {
+   "id": "top-line",
+   "label": "Top Line",
+   "desc": "Garis atas yang bergeser",
+   "aliases": [
+    "topline",
+    "garis-atas"
+   ]
+  },
+  {
+   "id": "dock",
+   "label": "Dock",
+   "desc": "Ikon membesar ala dock",
+   "aliases": [
+    "macos",
+    "magnify",
+    "zoom"
+   ]
+  },
+  {
+   "id": "island",
+   "label": "Island",
+   "desc": "Pil gelap, label melebar di tab aktif",
+   "aliases": [
+    "dynamic-island",
+    "pill",
+    "pil"
+   ]
+  },
+  {
+   "id": "segmented",
+   "label": "Segmented",
+   "desc": "Kontrol segmen ala iOS",
+   "aliases": [
+    "segment",
+    "ios-segmented",
+    "switch"
+   ]
+  },
+  {
+   "id": "neon",
+   "label": "Neon",
+   "desc": "Glow menyala di tab aktif",
+   "aliases": [
+    "glow",
+    "cyber"
+   ]
+  },
+  {
+   "id": "ink",
+   "label": "Ink Bar",
+   "desc": "Bar datar bergaris atas, label kapital kecil, ikon aktif naik (gaya Mori)",
+   "aliases": [
+    "mori",
+    "mori-bar",
+    "kertas",
+    "paper"
+   ]
+  },
+  {
+   "id": "classic",
+   "label": "Classic",
+   "desc": "Bar klasik, label hanya di tab aktif",
+   "aliases": [
+    "m2",
+    "material2",
+    "standar",
+    "default"
+   ]
+  }
+ ],
+ "corner": [
+  {
+   "id": "round",
+   "label": "Round",
+   "desc": "Radius dari tema",
+   "aliases": [
+    "bulat",
+    "default",
+    "rounded"
+   ]
+  },
+  {
+   "id": "squircle",
+   "label": "Squircle",
+   "desc": "Sudut superelips, lebih besar",
+   "aliases": [
+    "super",
+    "ios-corner"
+   ]
+  },
+  {
+   "id": "modern",
+   "label": "Modern",
+   "desc": "Sudut 10px (preset Mori)",
+   "aliases": [
+    "10px",
+    "moderen"
+   ]
+  },
+  {
+   "id": "soft",
+   "label": "Soft",
+   "desc": "Sudut 20px (preset Mori 'round')",
+   "aliases": [
+    "20px",
+    "lembut"
+   ]
+  },
+  {
+   "id": "pill",
+   "label": "Pill",
+   "desc": "Kapsul penuh",
+   "aliases": [
+    "kapsul",
+    "capsule"
+   ]
+  },
+  {
+   "id": "cut",
+   "label": "Cut",
+   "desc": "Sudut terpotong",
+   "aliases": [
+    "potong",
+    "bevel",
+    "chamfer"
+   ]
+  },
+  {
+   "id": "sharp",
+   "label": "Sharp",
+   "desc": "Hampir siku",
+   "aliases": [
+    "siku",
+    "kotak",
+    "square"
+   ]
+  }
+ ],
+ "bg": [
+  {
+   "id": "auto",
+   "label": "Otomatis",
+   "desc": "Ikut motif tema",
+   "aliases": [
+    "tema",
+    "default"
+   ]
+  },
+  {
+   "id": "mesh",
+   "label": "Mesh",
+   "desc": "Gumpalan warna liquid",
+   "aliases": [
+    "liquid",
+    "blob"
+   ]
+  },
+  {
+   "id": "galaxy",
+   "label": "Galaxy",
+   "desc": "Bintang berkelip + bintang jatuh",
+   "aliases": [
+    "bintang",
+    "stars",
+    "kosmik",
+    "space",
+    "angkasa",
+    "constellation"
+   ]
+  },
+  {
+   "id": "petals",
+   "label": "Kelopak",
+   "desc": "Kelopak/daun berjatuhan",
+   "aliases": [
+    "sakura",
+    "daun",
+    "leaves",
+    "petal"
+   ]
+  },
+  {
+   "id": "rain",
+   "label": "Hujan",
+   "desc": "Hujan turun deras",
+   "aliases": [
+    "hujan",
+    "gerimis",
+    "drizzle"
+   ]
+  },
+  {
+   "id": "snow",
+   "label": "Salju",
+   "desc": "Salju turun pelan",
+   "aliases": [
+    "salju",
+    "es",
+    "winter"
+   ]
+  },
+  {
+   "id": "fireflies",
+   "label": "Kunang-kunang",
+   "desc": "Titik cahaya melayang acak",
+   "aliases": [
+    "kunang",
+    "kunang-kunang",
+    "firefly"
+   ]
+  },
+  {
+   "id": "orbs",
+   "label": "Orbs",
+   "desc": "Bola cahaya lembut mengambang",
+   "aliases": [
+    "particles",
+    "partikel",
+    "ambient",
+    "bola"
+   ]
+  },
+  {
+   "id": "hearts",
+   "label": "Hati",
+   "desc": "Hati melayang naik",
+   "aliases": [
+    "love",
+    "heart",
+    "cinta"
+   ]
+  },
+  {
+   "id": "bubbles",
+   "label": "Gelembung",
+   "desc": "Gelembung naik",
+   "aliases": [
+    "bubble",
+    "boba",
+    "busa"
+   ]
+  },
+  {
+   "id": "clouds",
+   "label": "Awan",
+   "desc": "Awan berarak",
+   "aliases": [
+    "cloud",
+    "marshmallow"
+   ]
+  },
+  {
+   "id": "waves",
+   "label": "Ombak",
+   "desc": "Gelombang laut berlapis",
+   "aliases": [
+    "laut",
+    "ocean",
+    "samudra",
+    "wave"
+   ]
+  },
+  {
+   "id": "scales",
+   "label": "Sisik",
+   "desc": "Pola sisik berkilau",
+   "aliases": [
+    "sisik-ular",
+    "scale",
+    "naga"
+   ]
+  },
+  {
+   "id": "batik",
+   "label": "Batik",
+   "desc": "Pola batik bergeser pelan",
+   "aliases": [
+    "kawung",
+    "parang"
+   ]
+  },
+  {
+   "id": "embers",
+   "label": "Bara",
+   "desc": "Percikan api naik",
+   "aliases": [
+    "api",
+    "fire",
+    "sparks",
+    "percikan"
+   ]
+  },
+  {
+   "id": "fruit",
+   "label": "Buah",
+   "desc": "Buah-buahan melayang",
+   "aliases": [
+    "buah",
+    "fruits",
+    "emoji"
+   ]
+  },
+  {
+   "id": "gradient",
+   "label": "Gradien",
+   "desc": "Gradien statis",
+   "aliases": [
+    "gradasi",
+    "linear"
+   ]
+  },
+  {
+   "id": "solid",
+   "label": "Polos",
+   "desc": "Warna latar polos",
+   "aliases": [
+    "polos",
+    "oled",
+    "hitam"
+   ]
+  },
+  {
+   "id": "photo",
+   "label": "Foto",
+   "desc": "Foto buatan sendiri sebagai latar",
+   "aliases": [
+    "gambar",
+    "image",
+    "upload",
+    "wallpaper",
+    "foto-kustom"
+   ]
+  }
+ ],
+ "loader": [
+  {
+   "id": "google-dots",
+   "label": "Google Dots",
+   "desc": "4 titik warna melompat",
+   "aliases": [
+    "gdots",
+    "dots",
+    "titik",
+    "google"
+   ]
+  },
+  {
+   "id": "google-spinner",
+   "label": "Google Spinner",
+   "desc": "Busur 4 warna berputar",
+   "aliases": [
+    "gspinner",
+    "material-spinner",
+    "circular"
+   ]
+  },
+  {
+   "id": "ig-ring",
+   "label": "IG Ring",
+   "desc": "Cincin gradien senja berputar",
+   "aliases": [
+    "instagram",
+    "ig",
+    "story",
+    "cincin"
+   ]
+  },
+  {
+   "id": "fb-skeleton",
+   "label": "FB Skeleton",
+   "desc": "Kerangka shimmer avatar + baris teks",
+   "aliases": [
+    "facebook",
+    "fb",
+    "skeleton",
+    "shimmer"
+   ]
+  },
+  {
+   "id": "yt-bar",
+   "label": "YT Bar",
+   "desc": "Bilah progres merah di atas",
+   "aliases": [
+    "youtube",
+    "yt",
+    "bar",
+    "progress"
+   ]
+  },
+  {
+   "id": "wa-typing",
+   "label": "WA Typing",
+   "desc": "Tiga titik mengetik dalam gelembung",
+   "aliases": [
+    "whatsapp",
+    "wa",
+    "typing",
+    "ngetik"
+   ]
+  },
+  {
+   "id": "tg-arc",
+   "label": "TG Arc",
+   "desc": "Satu busur biru berputar",
+   "aliases": [
+    "telegram",
+    "tg",
+    "arc",
+    "busur"
+   ]
+  },
+  {
+   "id": "spotify-eq",
+   "label": "Spotify EQ",
+   "desc": "Equalizer 4 batang",
+   "aliases": [
+    "spotify",
+    "eq",
+    "equalizer",
+    "musik"
+   ]
+  },
+  {
+   "id": "tiktok-dots",
+   "label": "TikTok Dots",
+   "desc": "Dua titik cyan/merah bertukar",
+   "aliases": [
+    "tiktok",
+    "tt",
+    "duo"
+   ]
+  },
+  {
+   "id": "ios-ticks",
+   "label": "iOS Ticks",
+   "desc": "12 garis memudar berputar",
+   "aliases": [
+    "ios",
+    "ticks",
+    "apple",
+    "garis"
+   ]
+  },
+  {
+   "id": "pulse-ring",
+   "label": "Pulse Ring",
+   "desc": "Cincin berdenyut keluar",
+   "aliases": [
+    "pulse",
+    "denyut",
+    "ripple-ring"
+   ]
+  },
+  {
+   "id": "orbit",
+   "label": "Orbit",
+   "desc": "Planet mengorbit titik pusat",
+   "aliases": [
+    "planet",
+    "mengorbit"
+   ]
+  },
+  {
+   "id": "galaxy-swirl",
+   "label": "Galaxy Swirl",
+   "desc": "Pusaran galaksi berputar",
+   "aliases": [
+    "galaxy",
+    "spiral",
+    "pusaran",
+    "kosmik"
+   ]
+  },
+  {
+   "id": "heartbeat",
+   "label": "Heartbeat",
+   "desc": "Hati berdetak",
+   "aliases": [
+    "heart",
+    "hati",
+    "detak"
+   ]
+  },
+  {
+   "id": "fruit-bounce",
+   "label": "Fruit Bounce",
+   "desc": "Tiga buah memantul",
+   "aliases": [
+    "fruit",
+    "buah",
+    "bounce"
+   ]
+  },
+  {
+   "id": "wave-dots",
+   "label": "Wave Dots",
+   "desc": "Lima titik bergelombang",
+   "aliases": [
+    "wave",
+    "gelombang",
+    "titik-gelombang"
+   ]
+  }
+ ],
+ "lottie": [
+  {
+   "id": "heart-pop",
+   "label": "Heart Pop",
+   "desc": "Hati meletup + percikan",
+   "aliases": [
+    "love-pop",
+    "like",
+    "suka"
+   ]
+  },
+  {
+   "id": "check-success",
+   "label": "Check Success",
+   "desc": "Centang sukses menggambar diri",
+   "aliases": [
+    "success",
+    "centang",
+    "berhasil",
+    "ok"
+   ]
+  },
+  {
+   "id": "error-shake",
+   "label": "Error Shake",
+   "desc": "Silang merah bergetar",
+   "aliases": [
+    "error",
+    "gagal",
+    "silang"
+   ]
+  },
+  {
+   "id": "star-burst",
+   "label": "Star Burst",
+   "desc": "Bintang meledak radial",
+   "aliases": [
+    "burst",
+    "bintang",
+    "ledakan"
+   ]
+  },
+  {
+   "id": "confetti",
+   "label": "Confetti",
+   "desc": "Konfeti jatuh berwarna",
+   "aliases": [
+    "konfeti",
+    "perayaan",
+    "party"
+   ]
+  },
+  {
+   "id": "sparkle-twinkle",
+   "label": "Sparkle Twinkle",
+   "desc": "Kilau berkelip bergantian",
+   "aliases": [
+    "sparkle",
+    "kilau",
+    "twinkle"
+   ]
+  },
+  {
+   "id": "loading-orbit",
+   "label": "Loading Orbit",
+   "desc": "Tiga titik mengorbit",
+   "aliases": [
+    "orbit-loader",
+    "memuat"
+   ]
+  },
+  {
+   "id": "bubble-rise",
+   "label": "Bubble Rise",
+   "desc": "Gelembung naik",
+   "aliases": [
+    "bubble",
+    "gelembung"
+   ]
+  },
+  {
+   "id": "upload-arrow",
+   "label": "Upload Arrow",
+   "desc": "Panah unggah memantul",
+   "aliases": [
+    "upload",
+    "unggah",
+    "panah"
+   ]
+  },
+  {
+   "id": "petal-fall",
+   "label": "Petal Fall",
+   "desc": "Kelopak jatuh meliuk",
+   "aliases": [
+    "petal",
+    "kelopak",
+    "sakura"
+   ]
+  },
+  {
+   "id": "ripple",
+   "label": "Ripple",
+   "desc": "Tiga riak berurutan",
+   "aliases": [
+    "riak",
+    "air",
+    "water"
+   ]
+  },
+  {
+   "id": "heartbeat",
+   "label": "Heartbeat",
+   "desc": "Hati berdenyut loop",
+   "aliases": [
+    "detak",
+    "pulse-heart"
+   ]
+  }
+ ],
+ "motion": [
+  {
+   "id": "premium",
+   "label": "Premium",
+   "desc": "Semua animasi aktif",
+   "aliases": [
+    "penuh",
+    "full"
+   ]
+  },
+  {
+   "id": "calm",
+   "label": "Calm",
+   "desc": "Animasi dikurangi",
+   "aliases": [
+    "tenang",
+    "lite",
+    "hemat"
+   ]
+  },
+  {
+   "id": "off",
+   "label": "Off",
+   "desc": "Tanpa animasi",
+   "aliases": [
+    "mati",
+    "none",
+    "nonaktif",
+    "reduced"
+   ]
+  }
+ ],
+ "target": [
+  {
+   "id": "native",
+   "label": "Native (Compose)",
+   "desc": "APK Kotlin + Jetpack Compose murni",
+   "aliases": [
+    "apk",
+    "kotlin",
+    "compose",
+    "android"
+   ]
+  },
+  {
+   "id": "css",
+   "label": "CSS murni",
+   "desc": "Hanya CSS + atribut data-*, tanpa JS",
+   "aliases": [
+    "pure-css",
+    "stylesheet"
+   ]
+  },
+  {
+   "id": "css-first",
+   "label": "CSS-first",
+   "desc": "CSS sebagai sumber token, JS opsional",
+   "aliases": [
+    "cssfirst",
+    "web",
+    "pwa"
+   ]
+  },
+  {
+   "id": "semi",
+   "label": "Semi (Hybrid)",
+   "desc": "Shell Compose + WebView CSS lewat bridge",
+   "aliases": [
+    "hybrid",
+    "webview",
+    "capacitor"
+   ]
+  }
+ ],
+ "density": [
+  {
+   "id": "compact",
+   "label": "Compact",
+   "desc": "Rapat",
+   "aliases": [
+    "rapat",
+    "padat"
+   ]
+  },
+  {
+   "id": "comfortable",
+   "label": "Comfortable",
+   "desc": "Standar",
+   "aliases": [
+    "normal",
+    "default"
+   ]
+  },
+  {
+   "id": "spacious",
+   "label": "Spacious",
+   "desc": "Lega",
+   "aliases": [
+    "lega",
+    "longgar"
+   ]
+  }
+ ],
+ "font": [
+  {
+   "id": "system",
+   "label": "Sistem",
+   "desc": "Font bawaan perangkat",
+   "aliases": [
+    "default",
+    "sans"
+   ]
+  },
+  {
+   "id": "inter",
+   "label": "Inter",
+   "desc": "Inter (perlu dimuat sendiri)",
+   "aliases": [
+    "inter-font"
+   ]
+  },
+  {
+   "id": "jakarta",
+   "label": "Plus Jakarta Sans",
+   "desc": "Plus Jakarta Sans (perlu dimuat sendiri)",
+   "aliases": [
+    "plus-jakarta",
+    "plusjakarta"
+   ]
+  },
+  {
+   "id": "display",
+   "label": "Outfit Display",
+   "desc": "Outfit - font tampilan Mori (perlu dimuat sendiri)",
+   "aliases": [
+    "outfit",
+    "judul"
+   ]
+  },
+  {
+   "id": "serif",
+   "label": "Serif",
+   "desc": "Berkait",
+   "aliases": [
+    "klasik",
+    "berkait"
+   ]
+  },
+  {
+   "id": "mono",
+   "label": "Mono",
+   "desc": "Monospace / Space Mono",
+   "aliases": [
+    "monospace",
+    "kode",
+    "code",
+    "space-mono"
+   ]
+  },
+  {
+   "id": "rounded",
+   "label": "Rounded",
+   "desc": "Sans membulat",
+   "aliases": [
+    "bulat",
+    "ui-rounded"
+   ]
+  },
+  {
+   "id": "handwriting",
+   "label": "Tulisan tangan",
+   "desc": "Cursive",
+   "aliases": [
+    "cursive",
+    "tulisan",
+    "handwrite"
+   ]
+  }
+ ],
+ "packs": [
+  {
+   "id": "galaxy-night",
+   "label": "Galaxy Night",
+   "aliases": [
+    "galaksi",
+    "galaxy-pack",
+    "malam-bintang"
+   ],
+   "settings": {
+    "theme": "kosmik",
+    "mode": "dark",
+    "surface": "glass",
+    "tab": "glass-float",
+    "bg": "galaxy",
+    "loader": "galaxy-swirl",
+    "corner": "round"
+   }
+  },
+  {
+   "id": "cute-pop",
+   "label": "Cute Pop",
+   "aliases": [
+    "cute-pack",
+    "imut",
+    "kawaii"
+   ],
+   "settings": {
+    "theme": "cute",
+    "mode": "light",
+    "surface": "clay",
+    "tab": "island",
+    "bg": "hearts",
+    "loader": "heartbeat",
+    "corner": "pill"
+   }
+  },
+  {
+   "id": "candy",
+   "label": "Candy",
+   "aliases": [
+    "permen",
+    "cuty-pack"
+   ],
+   "settings": {
+    "theme": "cuty",
+    "mode": "light",
+    "surface": "clay",
+    "tab": "3d",
+    "bg": "bubbles",
+    "loader": "tiktok-dots",
+    "corner": "squircle"
+   }
+  },
+  {
+   "id": "laut-selatan",
+   "label": "Laut Selatan",
+   "aliases": [
+    "roro-kidul-pack",
+    "samudra-selatan",
+    "kidul"
+   ],
+   "settings": {
+    "theme": "rorokidul",
+    "mode": "dark",
+    "surface": "glass",
+    "tab": "dock",
+    "bg": "waves",
+    "loader": "orbit",
+    "corner": "round"
+   }
+  },
+  {
+   "id": "sisik-emas",
+   "label": "Sisik Emas",
+   "aliases": [
+    "blorong-pack",
+    "sisik"
+   ],
+   "settings": {
+    "theme": "blorong",
+    "mode": "dark",
+    "surface": "outline",
+    "tab": "underline",
+    "bg": "scales",
+    "loader": "pulse-ring",
+    "corner": "cut"
+   }
+  },
+  {
+   "id": "fruit-market",
+   "label": "Fruit Market",
+   "aliases": [
+    "buah-pack",
+    "pasar-buah",
+    "fruit-salad"
+   ],
+   "settings": {
+    "theme": "strawberry",
+    "mode": "light",
+    "surface": "clay",
+    "tab": "segmented",
+    "bg": "fruit",
+    "loader": "fruit-bounce",
+    "corner": "squircle"
+   }
+  },
+  {
+   "id": "material-you",
+   "label": "Material You",
+   "aliases": [
+    "material",
+    "m3",
+    "you",
+    "materialyou"
+   ],
+   "settings": {
+    "theme": "material3",
+    "mode": "system",
+    "surface": "material-you",
+    "tab": "material-you",
+    "bg": "gradient",
+    "loader": "google-spinner",
+    "corner": "round"
+   }
+  },
+  {
+   "id": "3d-toy",
+   "label": "3D Toy",
+   "aliases": [
+    "3d",
+    "three-d",
+    "toy",
+    "mainan"
+   ],
+   "settings": {
+    "theme": "photos",
+    "mode": "light",
+    "surface": "3d",
+    "tab": "3d",
+    "bg": "solid",
+    "loader": "google-dots",
+    "corner": "squircle"
+   }
+  },
+  {
+   "id": "clear-photo",
+   "label": "Clear Photo",
+   "aliases": [
+    "transparan-foto",
+    "foto-bening",
+    "wallpaper-pack"
+   ],
+   "settings": {
+    "theme": "clearglass",
+    "mode": "dark",
+    "surface": "transparent",
+    "tab": "island",
+    "bg": "photo",
+    "loader": "ios-ticks",
+    "corner": "pill",
+    "alpha": "0.18"
+   }
+  },
+  {
+   "id": "cyber-neon",
+   "label": "Cyber Neon",
+   "aliases": [
+    "neon-pack",
+    "cyber"
+   ],
+   "settings": {
+    "theme": "cyberpunk",
+    "mode": "dark",
+    "surface": "neon",
+    "tab": "neon",
+    "bg": "galaxy",
+    "loader": "spotify-eq",
+    "corner": "cut"
+   }
+  },
+  {
+   "id": "minimal-oled",
+   "label": "Minimal OLED",
+   "aliases": [
+    "oled",
+    "hemat",
+    "minimal-pack"
+   ],
+   "settings": {
+    "theme": "midnight",
+    "mode": "dark",
+    "surface": "flat",
+    "tab": "underline",
+    "bg": "solid",
+    "loader": "yt-bar",
+    "corner": "sharp",
+    "motion": "calm"
+   }
+  },
+  {
+   "id": "mori",
+   "label": "Mori Ink",
+   "aliases": [
+    "mori-ink",
+    "mori-theme",
+    "tinta"
+   ],
+   "settings": {
+    "theme": "mori",
+    "mode": "system",
+    "surface": "glass",
+    "glass": "subtle",
+    "tab": "ink",
+    "corner": "sharp",
+    "bg": "galaxy",
+    "font": "display",
+    "bgBright": "150",
+    "bgSpeed": "100",
+    "textSize": "small"
+   }
+  },
+  {
+   "id": "social-feel",
+   "label": "Social Feel",
+   "aliases": [
+    "sosmed",
+    "feed"
+   ],
+   "settings": {
+    "theme": "photos",
+    "mode": "light",
+    "surface": "glass",
+    "tab": "classic",
+    "bg": "mesh",
+    "loader": "ig-ring",
+    "corner": "round"
+   }
+  }
+ ],
+ "domains": {
+  "theme": {
+   "key": "theme",
+   "aliases": [
+    "tema",
+    "skin",
+    "warna-tema"
+   ]
+  },
+  "mode": {
+   "key": "mode",
+   "aliases": [
+    "gelap-terang",
+    "dark-mode"
+   ]
+  },
+  "surface": {
+   "key": "surface",
+   "aliases": [
+    "kartu",
+    "card",
+    "cards",
+    "permukaan"
+   ]
+  },
+  "tab": {
+   "key": "tab",
+   "aliases": [
+    "tabs",
+    "nav",
+    "navbar",
+    "navigasi",
+    "bottom-nav",
+    "bar"
+   ]
+  },
+  "corner": {
+   "key": "corner",
+   "aliases": [
+    "sudut",
+    "corners",
+    "shape",
+    "bentuk"
+   ]
+  },
+  "bg": {
+   "key": "bg",
+   "aliases": [
+    "background",
+    "latar",
+    "wallpaper",
+    "backdrop"
+   ]
+  },
+  "loader": {
+   "key": "loader",
+   "aliases": [
+    "loading",
+    "memuat",
+    "spinner",
+    "progress"
+   ]
+  },
+  "lottie": {
+   "key": "lottie",
+   "aliases": [
+    "animasi",
+    "anim",
+    "animation",
+    "motion-json"
+   ]
+  },
+  "motion": {
+   "key": "motion",
+   "aliases": [
+    "gerak",
+    "animasi-level"
+   ]
+  },
+  "target": {
+   "key": "target",
+   "aliases": [
+    "output",
+    "platform",
+    "build"
+   ]
+  },
+  "glass": {
+   "key": "glass",
+   "aliases": [
+    "level-kaca",
+    "glassmorphism",
+    "kaca-level"
+   ]
+  },
+  "density": {
+   "key": "density",
+   "aliases": [
+    "kepadatan",
+    "spacing"
+   ]
+  },
+  "font": {
+   "key": "font",
+   "aliases": [
+    "huruf",
+    "typeface",
+    "tipografi"
+   ]
+  }
+ },
+ "valueCommands": [
+  {
+   "name": "accent",
+   "aliases": [
+    "aksen",
+    "color",
+    "warna"
+   ],
+   "example": "/accent #ff4081",
+   "desc": "Ganti warna aksen (hex atau nama: merah, biru, hijau, ungu, pink, emas...)"
+  },
+  {
+   "name": "radius",
+   "aliases": [
+    "r",
+    "bulatan"
+   ],
+   "example": "/radius 28",
+   "desc": "Radius sudut dalam dp/px (0-48)"
+  },
+  {
+   "name": "alpha",
+   "aliases": [
+    "opacity",
+    "transparansi",
+    "tembus"
+   ],
+   "example": "/alpha 0.4",
+   "desc": "Transparansi kartu 0.05-0.96 (atau 40%)"
+  },
+  {
+   "name": "grid",
+   "aliases": [
+    "kolom",
+    "columns"
+   ],
+   "example": "/grid 4",
+   "desc": "Jumlah kolom grid 2-6"
+  },
+  {
+   "name": "labels",
+   "aliases": [
+    "label",
+    "navlabels"
+   ],
+   "example": "/labels off",
+   "desc": "Tampilkan label tab on/off"
+  },
+  {
+   "name": "dim",
+   "aliases": [
+    "gelapkan",
+    "overlay"
+   ],
+   "example": "/dim 0.35",
+   "desc": "Peredupan foto latar 0-0.9"
+  },
+  {
+   "name": "blur",
+   "aliases": [
+    "buram"
+   ],
+   "example": "/blur 12",
+   "desc": "Blur foto latar 0-40 (hanya foto)"
+  },
+  {
+   "name": "animbg",
+   "aliases": [
+    "animated-bg",
+    "bg-anim"
+   ],
+   "example": "/animbg on",
+   "desc": "Animasi latar on/off"
+  },
+  {
+   "name": "speed",
+   "aliases": [
+    "kecepatan",
+    "bgspeed"
+   ],
+   "example": "/speed 100",
+   "desc": "Kecepatan partikel latar 30-200 (%)"
+  },
+  {
+   "name": "brightness",
+   "aliases": [
+    "bright",
+    "kecerahan"
+   ],
+   "example": "/brightness 150",
+   "desc": "Kecerahan partikel latar 20-200 (%)"
+  },
+  {
+   "name": "textsize",
+   "aliases": [
+    "ukuran-teks",
+    "fontsize",
+    "teks"
+   ],
+   "example": "/textsize medium",
+   "desc": "Ukuran teks: small | medium | large"
+  },
+  {
+   "name": "engine",
+   "aliases": [
+    "mesin"
+   ],
+   "example": "/engine canvas",
+   "desc": "Mesin partikel web: css (ringan) | canvas (interaktif, sentuhan menolak partikel)"
+  }
+ ],
+ "utilityCommands": [
+  {
+   "name": "pack",
+   "example": "/pack galaxy-night",
+   "desc": "Terapkan paket kombinasi (atau cukup /galaxy-night)"
+  },
+  {
+   "name": "list",
+   "example": "/list tab",
+   "desc": "Daftar item. Tanpa argumen = ringkasan semua domain"
+  },
+  {
+   "name": "random",
+   "example": "/random",
+   "desc": "Acak tema + preset"
+  },
+  {
+   "name": "reset",
+   "example": "/reset",
+   "desc": "Kembali ke bawaan Nexora"
+  },
+  {
+   "name": "export",
+   "example": "/export json",
+   "desc": "Ekspor state (json | css | kotlin)"
+  },
+  {
+   "name": "install",
+   "example": "/install native",
+   "desc": "Buat rencana instal untuk AI (native | css | css-first | semi)"
+  },
+  {
+   "name": "help",
+   "example": "/help",
+   "desc": "Tampilkan bantuan"
+  }
+ ],
+ "namedColors": {
+  "merah": "#DC2626",
+  "red": "#DC2626",
+  "biru": "#2563EB",
+  "blue": "#2563EB",
+  "hijau": "#16A34A",
+  "green": "#16A34A",
+  "ungu": "#7C3AED",
+  "purple": "#7C3AED",
+  "pink": "#DB2777",
+  "emas": "#B45309",
+  "gold": "#B45309",
+  "oranye": "#EA580C",
+  "orange": "#EA580C",
+  "kuning": "#A16207",
+  "yellow": "#A16207",
+  "cyan": "#0E7490",
+  "tosca": "#0F766E",
+  "teal": "#0F766E",
+  "coklat": "#92400E",
+  "brown": "#92400E",
+  "hitam": "#111827",
+  "abu": "#475569",
+  "gray": "#475569"
+ },
+ "manifest": {
+  "native": {
+   "title": "Native (APK Kotlin + Jetpack Compose)",
+   "summary": "Seluruh UI Compose memakai token tema; slash command berjalan di dalam aplikasi lewat NxThemeStore.run().",
+   "files": [
+    "src/ui/theme/Themes.kt",
+    "src/ui/theme/ThemeIds.kt",
+    "src/ui/theme/ThemesExtra.kt",
+    "src/ui/theme/NexoraTheme.kt",
+    "src/ui/theme/ThemeSettings.kt",
+    "src/ui/theme/NxThemeStore.kt",
+    "src/ui/theme/NxTypography.kt",
+    "src/ui/presets/PresetEnums.kt",
+    "src/ui/presets/Shapes.kt",
+    "src/ui/components/Glass.kt",
+    "src/ui/components/MeshBackground.kt",
+    "src/ui/components/Motion.kt",
+    "src/ui/components/GlassTopBar.kt",
+    "src/ui/components/FloatingNav.kt",
+    "src/ui/components/NxTabBar.kt",
+    "src/ui/components/Inputs.kt",
+    "src/ui/components/EmptyStates.kt",
+    "src/ui/background/NexoraBackground.kt",
+    "src/ui/background/Particles.kt",
+    "src/ui/background/PhotoBackground.kt",
+    "src/ui/loaders/NxLoader.kt",
+    "src/ui/motion/NxMotion.kt",
+    "src/ui/motion/NxShapes.kt",
+    "src/ui/command/NxRegistry.kt",
+    "src/ui/command/NxCommand.kt",
+    "src/ui/command/NxCommandBar.kt",
+    "src/ui/demo/ThemeGalleryScreen.kt",
+    "lottie/*.json  ->  app/src/main/assets/lottie/"
+   ],
+   "steps": [
+    "Audit proyek: versi Kotlin (perlu 1.9+ untuk Enum.entries; kalau lebih lama ganti entries -> values()), versi Compose BOM, package utama.",
+    "Salin berkas Kotlin ke package UI proyek dan sesuaikan baris package/import (default com.nexoracloud.app.ui.*).",
+    "Salin lottie/*.json ke app/src/main/assets/lottie/.",
+    "Jalankan python3 tools/generate.py bila registry diubah, lalu salin ulang berkas yang berubah (ThemeIds/ThemesExtra/PresetEnums/NxRegistry).",
+    "Buat NxThemeStore(context) satu kali (mis. di Application/Activity) lalu bungkus root dengan NexoraTheme(store) { Box { NexoraBackground(); ... } }.",
+    "Ganti pemanggilan GlassSurface/FloatingNav lama tidak perlu: keduanya sudah otomatis mengikuti SurfaceStyle/TabStyle/CornerStyle.",
+    "Tambahkan NxCommandBar(store) di layar Pengaturan Tampilan agar pengguna/AI bisa mengetik /perintah.",
+    "Dependency: Material Icons Extended, androidx.activity-compose (photo picker), tanpa library Lottie. Jangan ubah versi BOM proyek.",
+    "Build, lalu uji light/dark, font scale, motion Off, dan ThemeGalleryScreen untuk semua tema."
+   ]
+  },
+  "css": {
+   "title": "CSS murni (tanpa JavaScript)",
+   "summary": "Tema dipilih lewat atribut data-nx-* pada <html>. Latar partikel memakai 18 elemen <i> yang ditulis manual.",
+   "files": [
+    "css/nexora.css  (atau css/modules/*.css bila ingin memilih sendiri)"
+   ],
+   "steps": [
+    "Tambahkan <link rel=\"stylesheet\" href=\"css/nexora.css\"> dan class nx-root pada <body>.",
+    "Set atribut pada <html>, contoh: data-nx-theme=\"kosmik\" data-nx-mode=\"dark\" data-nx-surface=\"glass\" data-nx-tab=\"glass-float\" data-nx-bg=\"galaxy\".",
+    "Tambahkan <div class=\"nx-bg\"> berisi 18 elemen <i></i> di awal <body>.",
+    "Pakai class .nx-surface untuk kartu, .nx-tabs/.nx-tab untuk navigasi, .nx-btn, .nx-chip, .nx-loader[data-loader].",
+    "Indikator tab bergeser butuh --nx-i (indeks aktif) yang diatur lewat style inline atau JS kecil sendiri.",
+    "Foto latar: data-nx-bg=\"photo\" dan style=\"--nx-photo:url(foto.jpg);--nx-dim:.3;--nx-photo-blur:6px\"."
+   ]
+  },
+  "css-first": {
+   "title": "CSS-first (CSS sebagai sumber token, JS opsional)",
+   "summary": "Tampilan 100% dari CSS; nexora.js hanya menambah perintah slash, simpan pilihan, upload foto, loader & animasi.",
+   "files": [
+    "css/nexora.css  (atau css/modules/*.css bila ingin memilih sendiri)",
+    "js/nexora.registry.js",
+    "js/nexora.js",
+    "js/nexora.motion.js",
+    "js/nexora.particles.js (opsional: latar canvas interaktif)",
+    "js/nexora.lottie-pack.js (opsional)"
+   ],
+   "steps": [
+    "Muat css/nexora.css lalu skrip berurutan: nexora.registry.js, nexora.js, nexora.lottie-pack.js, nexora.motion.js, nexora.particles.js (opsional).",
+    "Panggil NX.init() sekali saat start; selesai. Tema, preset, dan latar sudah aktif.",
+    "Jalankan NX.run('/theme kosmik /tab material you') dari tombol/AI mana pun; NX.mountConsole(el) untuk kolom perintah siap pakai.",
+    "Bungkus APK dengan WebView/Capacitor bila perlu: tampilan tetap dari CSS yang sama."
+   ]
+  },
+  "semi": {
+   "title": "Semi / Hybrid (shell Compose + konten WebView ber-CSS)",
+   "summary": "Aplikasi tetap native (nav, top bar, pengaturan) sementara halaman web memakai CSS yang sama; NexoraWebBridge menyinkronkan tema.",
+   "files": [
+    "src/ui/theme/Themes.kt",
+    "src/ui/theme/ThemeIds.kt",
+    "src/ui/theme/ThemesExtra.kt",
+    "src/ui/theme/NexoraTheme.kt",
+    "src/ui/theme/ThemeSettings.kt",
+    "src/ui/theme/NxThemeStore.kt",
+    "src/ui/theme/NxTypography.kt",
+    "src/ui/presets/PresetEnums.kt",
+    "src/ui/presets/Shapes.kt",
+    "src/ui/components/Glass.kt",
+    "src/ui/components/MeshBackground.kt",
+    "src/ui/components/Motion.kt",
+    "src/ui/components/GlassTopBar.kt",
+    "src/ui/components/FloatingNav.kt",
+    "src/ui/components/NxTabBar.kt",
+    "src/ui/components/Inputs.kt",
+    "src/ui/components/EmptyStates.kt",
+    "src/ui/background/NexoraBackground.kt",
+    "src/ui/background/Particles.kt",
+    "src/ui/background/PhotoBackground.kt",
+    "src/ui/loaders/NxLoader.kt",
+    "src/ui/motion/NxMotion.kt",
+    "src/ui/motion/NxShapes.kt",
+    "src/ui/command/NxRegistry.kt",
+    "src/ui/command/NxCommand.kt",
+    "src/ui/command/NxCommandBar.kt",
+    "src/ui/demo/ThemeGalleryScreen.kt",
+    "lottie/*.json  ->  app/src/main/assets/lottie/",
+    "src/ui/bridge/NexoraWebBridge.kt",
+    "css/nexora.css  (atau css/modules/*.css bila ingin memilih sendiri)",
+    "js/nexora.registry.js",
+    "js/nexora.js (opsional di dalam WebView)"
+   ],
+   "steps": [
+    "Lakukan semua langkah target native.",
+    "Taruh css/nexora.css (dan js bila dipakai) di app/src/main/assets/web/ lalu muat halaman dengan WebViewAssetLoader.",
+    "Gunakan NexoraWebBridge.attach(webView, store): setiap perubahan tema di Compose otomatis menulis atribut data-nx-* ke halaman.",
+    "Jangan mengaktifkan akses file:// atau JS bridge untuk URL tak tepercaya; muat hanya aset lokal."
+   ]
+  }
+ }
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "glass",
+  "label": "Liquid Glass",
+  "desc": "Kaca translusen + kilau diagonal (gaya asli Nexora)",
+  "aliases": [
+   "kaca",
+   "liquid",
+   "ios",
+   "frosted-glass"
+  ]
+ },
+ {
+  "id": "material-you",
+  "label": "Material You",
+  "desc": "Tonal lembut, tanpa border",
+  "aliases": [
+   "material",
+   "m3",
+   "you",
+   "materialyou",
+   "tonal"
+  ]
+ },
+ {
+  "id": "flat",
+  "label": "Flat",
+  "desc": "Datar dan bersih",
+  "aliases": [
+   "datar",
+   "minimal",
+   "plain"
+  ]
+ },
+ {
+  "id": "neumorph",
+  "label": "Neumorph",
+  "desc": "Timbul-lembut dua bayangan",
+  "aliases": [
+   "neumorphism",
+   "soft-ui",
+   "soft"
+  ]
+ },
+ {
+  "id": "3d",
+  "label": "3D Key",
+  "desc": "Tebal bertingkat, tenggelam saat ditekan",
+  "aliases": [
+   "three-d",
+   "threed",
+   "3-d",
+   "timbul",
+   "tombol-3d"
+  ]
+ },
+ {
+  "id": "outline",
+  "label": "Outline",
+  "desc": "Hanya garis tepi",
+  "aliases": [
+   "garis",
+   "border",
+   "wire"
+  ]
+ },
+ {
+  "id": "clay",
+  "label": "Clay",
+  "desc": "Empuk seperti tanah liat, highlight dalam",
+  "aliases": [
+   "claymorphism",
+   "empuk",
+   "plastisin"
+  ]
+ },
+ {
+  "id": "transparent",
+  "label": "Transparan",
+  "desc": "Nyaris bening di atas foto",
+  "aliases": [
+   "bening",
+   "clear",
+   "transparan"
+  ]
+ },
+ {
+  "id": "solid",
+  "label": "Solid",
+  "desc": "Warna penuh tanpa tembus pandang",
+  "aliases": [
+   "opaque",
+   "padat"
+  ]
+ },
+ {
+  "id": "neon",
+  "label": "Neon",
+  "desc": "Tepi menyala",
+  "aliases": [
+   "glow",
+   "cyber",
+   "menyala"
+  ]
+ }
+]

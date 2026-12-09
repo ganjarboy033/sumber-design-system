@@ -1,0 +1,68 @@
+[
+ {
+  "id": "round",
+  "label": "Round",
+  "desc": "Radius dari tema",
+  "aliases": [
+   "bulat",
+   "default",
+   "rounded"
+  ]
+ },
+ {
+  "id": "squircle",
+  "label": "Squircle",
+  "desc": "Sudut superelips, lebih besar",
+  "aliases": [
+   "super",
+   "ios-corner"
+  ]
+ },
+ {
+  "id": "modern",
+  "label": "Modern",
+  "desc": "Sudut 10px (preset Mori)",
+  "aliases": [
+   "10px",
+   "moderen"
+  ]
+ },
+ {
+  "id": "soft",
+  "label": "Soft",
+  "desc": "Sudut 20px (preset Mori 'round')",
+  "aliases": [
+   "20px",
+   "lembut"
+  ]
+ },
+ {
+  "id": "pill",
+  "label": "Pill",
+  "desc": "Kapsul penuh",
+  "aliases": [
+   "kapsul",
+   "capsule"
+  ]
+ },
+ {
+  "id": "cut",
+  "label": "Cut",
+  "desc": "Sudut terpotong",
+  "aliases": [
+   "potong",
+   "bevel",
+   "chamfer"
+  ]
+ },
+ {
+  "id": "sharp",
+  "label": "Sharp",
+  "desc": "Hampir siku",
+  "aliases": [
+   "siku",
+   "kotak",
+   "square"
+  ]
+ }
+]

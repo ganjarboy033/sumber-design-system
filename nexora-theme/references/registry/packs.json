@@ -1,0 +1,240 @@
+[
+ {
+  "id": "galaxy-night",
+  "label": "Galaxy Night",
+  "aliases": [
+   "galaksi",
+   "galaxy-pack",
+   "malam-bintang"
+  ],
+  "settings": {
+   "theme": "kosmik",
+   "mode": "dark",
+   "surface": "glass",
+   "tab": "glass-float",
+   "bg": "galaxy",
+   "loader": "galaxy-swirl",
+   "corner": "round"
+  }
+ },
+ {
+  "id": "cute-pop",
+  "label": "Cute Pop",
+  "aliases": [
+   "cute-pack",
+   "imut",
+   "kawaii"
+  ],
+  "settings": {
+   "theme": "cute",
+   "mode": "light",
+   "surface": "clay",
+   "tab": "island",
+   "bg": "hearts",
+   "loader": "heartbeat",
+   "corner": "pill"
+  }
+ },
+ {
+  "id": "candy",
+  "label": "Candy",
+  "aliases": [
+   "permen",
+   "cuty-pack"
+  ],
+  "settings": {
+   "theme": "cuty",
+   "mode": "light",
+   "surface": "clay",
+   "tab": "3d",
+   "bg": "bubbles",
+   "loader": "tiktok-dots",
+   "corner": "squircle"
+  }
+ },
+ {
+  "id": "laut-selatan",
+  "label": "Laut Selatan",
+  "aliases": [
+   "roro-kidul-pack",
+   "samudra-selatan",
+   "kidul"
+  ],
+  "settings": {
+   "theme": "rorokidul",
+   "mode": "dark",
+   "surface": "glass",
+   "tab": "dock",
+   "bg": "waves",
+   "loader": "orbit",
+   "corner": "round"
+  }
+ },
+ {
+  "id": "sisik-emas",
+  "label": "Sisik Emas",
+  "aliases": [
+   "blorong-pack",
+   "sisik"
+  ],
+  "settings": {
+   "theme": "blorong",
+   "mode": "dark",
+   "surface": "outline",
+   "tab": "underline",
+   "bg": "scales",
+   "loader": "pulse-ring",
+   "corner": "cut"
+  }
+ },
+ {
+  "id": "fruit-market",
+  "label": "Fruit Market",
+  "aliases": [
+   "buah-pack",
+   "pasar-buah",
+   "fruit-salad"
+  ],
+  "settings": {
+   "theme": "strawberry",
+   "mode": "light",
+   "surface": "clay",
+   "tab": "segmented",
+   "bg": "fruit",
+   "loader": "fruit-bounce",
+   "corner": "squircle"
+  }
+ },
+ {
+  "id": "material-you",
+  "label": "Material You",
+  "aliases": [
+   "material",
+   "m3",
+   "you",
+   "materialyou"
+  ],
+  "settings": {
+   "theme": "material3",
+   "mode": "system",
+   "surface": "material-you",
+   "tab": "material-you",
+   "bg": "gradient",
+   "loader": "google-spinner",
+   "corner": "round"
+  }
+ },
+ {
+  "id": "3d-toy",
+  "label": "3D Toy",
+  "aliases": [
+   "3d",
+   "three-d",
+   "toy",
+   "mainan"
+  ],
+  "settings": {
+   "theme": "photos",
+   "mode": "light",
+   "surface": "3d",
+   "tab": "3d",
+   "bg": "solid",
+   "loader": "google-dots",
+   "corner": "squircle"
+  }
+ },
+ {
+  "id": "clear-photo",
+  "label": "Clear Photo",
+  "aliases": [
+   "transparan-foto",
+   "foto-bening",
+   "wallpaper-pack"
+  ],
+  "settings": {
+   "theme": "clearglass",
+   "mode": "dark",
+   "surface": "transparent",
+   "tab": "island",
+   "bg": "photo",
+   "loader": "ios-ticks",
+   "corner": "pill",
+   "alpha": "0.18"
+  }
+ },
+ {
+  "id": "cyber-neon",
+  "label": "Cyber Neon",
+  "aliases": [
+   "neon-pack",
+   "cyber"
+  ],
+  "settings": {
+   "theme": "cyberpunk",
+   "mode": "dark",
+   "surface": "neon",
+   "tab": "neon",
+   "bg": "galaxy",
+   "loader": "spotify-eq",
+   "corner": "cut"
+  }
+ },
+ {
+  "id": "minimal-oled",
+  "label": "Minimal OLED",
+  "aliases": [
+   "oled",
+   "hemat",
+   "minimal-pack"
+  ],
+  "settings": {
+   "theme": "midnight",
+   "mode": "dark",
+   "surface": "flat",
+   "tab": "underline",
+   "bg": "solid",
+   "loader": "yt-bar",
+   "corner": "sharp",
+   "motion": "calm"
+  }
+ },
+ {
+  "id": "mori",
+  "label": "Mori Ink",
+  "aliases": [
+   "mori-ink",
+   "mori-theme",
+   "tinta"
+  ],
+  "settings": {
+   "theme": "mori",
+   "mode": "system",
+   "surface": "glass",
+   "glass": "subtle",
+   "tab": "ink",
+   "corner": "sharp",
+   "bg": "galaxy",
+   "font": "display",
+   "bgBright": "150",
+   "bgSpeed": "100",
+   "textSize": "small"
+  }
+ },
+ {
+  "id": "social-feel",
+  "label": "Social Feel",
+  "aliases": [
+   "sosmed",
+   "feed"
+  ],
+  "settings": {
+   "theme": "photos",
+   "mode": "light",
+   "surface": "glass",
+   "tab": "classic",
+   "bg": "mesh",
+   "loader": "ig-ring",
+   "corner": "round"
+  }
+ }
+]

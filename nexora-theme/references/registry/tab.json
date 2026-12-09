@@ -1,0 +1,125 @@
+[
+ {
+  "id": "glass-float",
+  "label": "Glass Float",
+  "desc": "Kapsul kaca melayang dengan indikator bergeser (asli Nexora)",
+  "aliases": [
+   "glass",
+   "float",
+   "floating",
+   "ios",
+   "kapsul"
+  ]
+ },
+ {
+  "id": "material-you",
+  "label": "Material You",
+  "desc": "Bar tonal, indikator pil di belakang ikon",
+  "aliases": [
+   "material",
+   "m3",
+   "you",
+   "materialyou"
+  ]
+ },
+ {
+  "id": "3d",
+  "label": "3D Keys",
+  "desc": "Tombol timbul yang tenggelam saat aktif",
+  "aliases": [
+   "three-d",
+   "threed",
+   "key",
+   "keys"
+  ]
+ },
+ {
+  "id": "neumorph",
+  "label": "Neumorph",
+  "desc": "Timbul dan tenggelam lembut",
+  "aliases": [
+   "soft",
+   "neumorphism"
+  ]
+ },
+ {
+  "id": "underline",
+  "label": "Underline",
+  "desc": "Garis bawah yang bergeser",
+  "aliases": [
+   "garis",
+   "line",
+   "bottom-line"
+  ]
+ },
+ {
+  "id": "top-line",
+  "label": "Top Line",
+  "desc": "Garis atas yang bergeser",
+  "aliases": [
+   "topline",
+   "garis-atas"
+  ]
+ },
+ {
+  "id": "dock",
+  "label": "Dock",
+  "desc": "Ikon membesar ala dock",
+  "aliases": [
+   "macos",
+   "magnify",
+   "zoom"
+  ]
+ },
+ {
+  "id": "island",
+  "label": "Island",
+  "desc": "Pil gelap, label melebar di tab aktif",
+  "aliases": [
+   "dynamic-island",
+   "pill",
+   "pil"
+  ]
+ },
+ {
+  "id": "segmented",
+  "label": "Segmented",
+  "desc": "Kontrol segmen ala iOS",
+  "aliases": [
+   "segment",
+   "ios-segmented",
+   "switch"
+  ]
+ },
+ {
+  "id": "neon",
+  "label": "Neon",
+  "desc": "Glow menyala di tab aktif",
+  "aliases": [
+   "glow",
+   "cyber"
+  ]
+ },
+ {
+  "id": "ink",
+  "label": "Ink Bar",
+  "desc": "Bar datar bergaris atas, label kapital kecil, ikon aktif naik (gaya Mori)",
+  "aliases": [
+   "mori",
+   "mori-bar",
+   "kertas",
+   "paper"
+  ]
+ },
+ {
+  "id": "classic",
+  "label": "Classic",
+  "desc": "Bar klasik, label hanya di tab aktif",
+  "aliases": [
+   "m2",
+   "material2",
+   "standar",
+   "default"
+  ]
+ }
+]
